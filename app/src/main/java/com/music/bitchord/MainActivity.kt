@@ -3896,10 +3896,10 @@ private fun BitChordApp(
                     showEqualizer = false
                     showReplay = false
                     settingsSubScreen = null
-                    showHistory = false
+                    transientUi.showHistory = false
                     showMelody = false
                     showGenres = false
-                    showDiscord = false
+                    transientUi.showDiscord = false
                     showSpotify = false
                     libraryShowAll = null
                     viewModel.closeMoodGenre()
