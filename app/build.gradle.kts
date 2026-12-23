@@ -76,7 +76,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.chordplay.music"
+        applicationId = "com.starchord.music"
         // 26 keeps reach wide; real-time blur (RenderEffect) kicks in on API 31+,
         // Haze falls back to a translucent scrim below that.
         minSdk = 26
@@ -131,12 +131,12 @@ android {
     productFlavors {
         create("dev") {
             dimension = "env"
-            applicationId = "com.dev.chordplay"
-            resValue("string", "app_name", "ChordPlay")
+            applicationId = "com.dev.starchord"
+            resValue("string", "app_name", "StarChord")
         }
         create("prod") {
             dimension = "env"
-            resValue("string", "app_name", "ChordPlay")
+            resValue("string", "app_name", "StarChord")
         }
     }
 

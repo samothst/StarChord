@@ -207,7 +207,37 @@ import com.music.bitchord.ui.player.MeshGradientBackground
 import com.music.bitchord.ui.player.MeshPalette
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.unit.Dp
+import kotlinx.coroutines.launch
+import com.music.bitchord.ui.player.PlayerPlatform
 import org.jetbrains.compose.resources.stringResource
+
+/** An artist the Library should scroll to once it shows the Artists tab. */
+data class LibraryArtistTarget(val browseId: String?, val name: String)
+
+/**
+ * The subscribed YouTube Music artists in alphabetical order (the order of the Artists tab
+ * under "Title A-Z", and of its letter index). Local or downloaded artists are left out.
+ */
+fun libraryArtistsAlphabetical(state: UiState<LibraryPage>): List<ShelfItem> {
+    val shelves = (state as? UiState.Success)?.data?.shelves.orEmpty()
+    return shelves.filter {
+        it.title.equals("Artists", ignoreCase = true) ||
+            it.title.equals("Subscriptions", ignoreCase = true)
+    }.flatMap { it.items }
+        .filter { item ->
+            val id = item.browseId
+            id != null && (id.startsWith("UC") || id.startsWith("MPLA"))
+        }
+        .distinctBy { it.browseId }
+        .sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.title })
+}
 
 /**
  * Filter categories for YouTube Music style Library tabs.
@@ -277,6 +307,9 @@ fun LibraryScreen(
     onSearchQueryChange: ((String) -> Unit)? = null,
     searchExpanded: Boolean? = null,
     onSearchExpandedChange: ((Boolean) -> Unit)? = null,
+    /** Scroll the Artists tab to this artist (or the nearest one alphabetically), then call back. */
+    scrollToArtist: LibraryArtistTarget? = null,
+    onScrollToArtistHandled: () -> Unit = {},
 ) = BoxWithConstraints(modifier.fillMaxSize()) {
     val columns = if (richLibraryCards) {
         compactLibraryColumns(maxWidth - PAGE_GUTTER * 2, LocalDensity.current.fontScale)
@@ -297,7 +330,14 @@ fun LibraryScreen(
     val activePlaylistSourceFilter = playlistSourceFilter ?: internalPlaylistSourceFilter
     val activeSearchQuery = searchQuery ?: internalSearchQuery
     val activeSearchExpanded = searchExpanded ?: internalSearchExpanded
+    val coroutineScope = rememberCoroutineScope()
     val updateSelectedFilter: (LibraryFilter) -> Unit = { value ->
+        if (value != activeSelectedFilter) {
+            coroutineScope.launch {
+                listState.scrollToItem(0)
+                verticalListState.scrollToItem(0)
+            }
+        }
         if (onSelectedFilterChange != null) onSelectedFilterChange(value) else internalSelectedFilter = value
     }
     val updatePlaylistSourceFilter: (PlaylistSourceFilter) -> Unit = { value ->
@@ -353,10 +393,89 @@ fun LibraryScreen(
     val orderedDeviceItems = remember(deviceItems, librarySort) {
         deviceItems.withDeviceDateOrder(librarySort)
     }
+    val artistsForNavigation = remember(
+        state, searchQuery, librarySort, pinnedPlaylists,
+        isOffline, downloadedCollectionIds, localPlaylistIds, orderedDeviceItems, activityStats,
+    ) {
+        val shelves = (state as? UiState.Success)?.data?.shelves.orEmpty()
+        val rawArtists = shelves.filter {
+            it.title.equals("Artists", ignoreCase = true) ||
+                it.title.equals("Subscriptions", ignoreCase = true)
+        }.flatMap { it.items.withCloudDateOrder(librarySort) }
+            .distinctBy { it.browseId ?: it.title }
+        projectLibraryItems(
+            items = rawArtists,
+            isOffline = isOffline,
+            downloadedCollectionIds = downloadedCollectionIds,
+            localPlaylistIds = localPlaylistIds,
+            searchQuery = searchQuery,
+            librarySort = librarySort,
+            pinnedPlaylists = pinnedPlaylists.toSet(),
+            deviceItemsForInference = orderedDeviceItems,
+            activityStats = activityStats,
+        )
+    }
+    val letterListState = if (libraryViewMode == LibraryViewMode.GRID) listState else verticalListState
+    val pinnedSet = remember(pinnedPlaylists) { pinnedPlaylists.toSet() }
+    val indexedItems: List<ShelfItem> = when {
+        !signedIn || state !is UiState.Success || effectiveSourceFilter == LibrarySourceFilter.SPOTIFY -> emptyList()
+        selectedFilter == LibraryFilter.ARTISTS -> artistsForNavigation.map { it.item }
+        else -> emptyList()
+    }
+    val showLetterBar = indexedItems.isNotEmpty()
+    val contentEndInset = if (showLetterBar) LETTER_BAR_CLEARANCE else PAGE_GUTTER
+    val headerEndInset = if (showLetterBar) LETTER_BAR_CLEARANCE - PAGE_GUTTER else 0.dp
+    val perRow = if (libraryViewMode == LibraryViewMode.GRID) columns else 1
+    val leadingRows = headerCount
+    val letterIndex = remember(indexedItems, pinnedSet) {
+        buildMap<Char, Int> {
+            indexedItems.forEachIndexed { index, item ->
+                if (item.browseId != null && item.browseId in pinnedSet) return@forEachIndexed
+                val letter = artistInitial(item.title)
+                if (letter !in this) put(letter, index)
+            }
+        }
+    }
+    var tappedLetter by remember { mutableStateOf<Char?>(null) }
+    LaunchedEffect(scrollToArtist, indexedItems, selectedFilter, leadingRows, perRow) {
+        val target = scrollToArtist ?: return@LaunchedEffect
+        if (selectedFilter != LibraryFilter.ARTISTS || indexedItems.isEmpty()) return@LaunchedEffect
+        val index = indexedItems.indexOfFirst { it.browseId != null && it.browseId == target.browseId }
+            .takeIf { it >= 0 }
+            ?: indexedItems.indexOfFirst { it.title.equals(target.name, ignoreCase = true) }
+                .takeIf { it >= 0 }
+            ?: indexedItems.indexOfFirst {
+                String.CASE_INSENSITIVE_ORDER.compare(it.title, target.name) >= 0
+            }.takeIf { it >= 0 }
+            ?: indexedItems.lastIndex
+        letterListState.scrollToItem(leadingRows + index / perRow)
+        onScrollToArtistHandled()
+    }
+    val activeLetter by remember(indexedItems, pinnedSet, leadingRows, perRow, letterIndex) {
+        derivedStateOf {
+            if (indexedItems.isEmpty()) {
+                null
+            } else {
+                val lastIndex = indexedItems.lastIndex
+                val firstRow = (letterListState.firstVisibleItemIndex - leadingRows).coerceAtLeast(0)
+                val firstItem = (firstRow * perRow).coerceIn(0, lastIndex)
+                val lastVisible = letterListState.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: 0
+                val lastRow = (lastVisible - leadingRows).coerceAtLeast(0)
+                val lastItem = (lastRow * perRow + perRow - 1).coerceIn(firstItem, lastIndex)
+                val tapped = tappedLetter
+                val tappedAt = tapped?.let { letterIndex[it] }
+                if (tapped != null && tappedAt != null && tappedAt in firstItem..lastItem) {
+                    tapped
+                } else {
+                    var i = firstItem
+                    while (i < lastIndex && indexedItems[i].browseId.let { it != null && it in pinnedSet }) i++
+                    artistInitial(indexedItems[i].title)
+                }
+            }
+        }
+    }
 
     LaunchedEffect(selectedFilter) {
-        listState.scrollToItem(0)
-        verticalListState.scrollToItem(0)
         if (selectedFilter != LibraryFilter.PLAYLISTS) {
             updatePlaylistSourceFilter(PlaylistSourceFilter.ALL)
         }
@@ -537,7 +656,7 @@ fun LibraryScreen(
                                         rememberSharedContentState(key = "lib_header_chips"),
                                         animatedVisibilityScope = this@AnimatedContent,
                                     )
-                                    .padding(bottom = 10.dp),
+                                    .padding(end = headerEndInset, bottom = 10.dp),
                             )
                         }
 
@@ -1450,6 +1569,7 @@ fun LibraryScreen(
                                                 sharedTransitionScope = this@SharedTransitionLayout,
                                                 animatedVisibilityScope = this@AnimatedContent,
                                                 reduceAnimation = reduceAnimation,
+                                                endInset = contentEndInset,
                                             )
                                         }
                                     }
@@ -1498,6 +1618,145 @@ fun LibraryScreen(
             }
         }
     }
+
+    if (showLetterBar) {
+        AlphabeticalIndexBar(
+            firstIndexByLetter = letterIndex,
+            activeLetter = activeLetter,
+            onLetterSelected = { letter, itemIndex, dragging ->
+                tappedLetter = letter
+                val target = leadingRows + itemIndex / perRow
+                coroutineScope.launch {
+                    if (dragging) letterListState.scrollToItem(target)
+                    else letterListState.animateScrollToItem(target)
+                }
+            },
+            modifier = Modifier
+                .align(Alignment.CenterEnd)
+                // Above the scrolling content so its touches are not taken by the list.
+                .zIndex(10f)
+                .fillMaxHeight()
+                .padding(
+                    top = effectiveContentPadding.calculateTopPadding() + 8.dp,
+                    bottom = (effectiveContentPadding.calculateBottomPadding() - 44.dp).coerceAtLeast(0.dp),
+                    end = LETTER_BAR_END_MARGIN,
+                ),
+        )
+    }
+}
+
+private val LETTER_BAR_WIDTH = 32.dp
+private val LETTER_BAR_END_MARGIN = 14.dp
+/** Space kept free on the right of the content so cards never run under the letter bar. */
+private val LETTER_BAR_CLEARANCE = LETTER_BAR_WIDTH + LETTER_BAR_END_MARGIN + 6.dp
+private val INDEX_LETTERS: List<Char> = ('A'..'Z').toList() + '#'
+
+@Composable
+private fun AlphabeticalIndexBar(
+    firstIndexByLetter: Map<Char, Int>,
+    activeLetter: Char?,
+    onLetterSelected: (letter: Char, itemIndex: Int, dragging: Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val currentLetters by rememberUpdatedState(firstIndexByLetter)
+    val currentOnSelected by rememberUpdatedState(onLetterSelected)
+
+    val glassPill = PlayerPlatform.host.playerControlGlassModifier(
+        shape = CircleShape,
+        accentColor = null,
+        showBorder = true,
+    )
+    val selectedPill = glassPill ?: remember {
+        Modifier
+            .clip(CircleShape)
+            .background(
+                Brush.verticalGradient(
+                    listOf(Color.White.copy(alpha = 0.30f), Color.White.copy(alpha = 0.10f)),
+                ),
+                CircleShape,
+            )
+            .border(0.75.dp, Color.White.copy(alpha = 0.35f), CircleShape)
+    }
+
+    Column(
+        modifier = modifier
+            .width(LETTER_BAR_WIDTH)
+            .padding(vertical = 4.dp)
+            .pointerInput(Unit) {
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false)
+                    val height = size.height.toFloat()
+                    if (height <= 0f) return@awaitEachGesture
+
+                    fun letterAt(y: Float): Char? {
+                        val slot = (y / height * INDEX_LETTERS.size).toInt()
+                            .coerceIn(0, INDEX_LETTERS.lastIndex)
+                        val map = currentLetters
+                        for (i in slot downTo 0) if (INDEX_LETTERS[i] in map) return INDEX_LETTERS[i]
+                        for (i in slot..INDEX_LETTERS.lastIndex) if (INDEX_LETTERS[i] in map) return INDEX_LETTERS[i]
+                        return null
+                    }
+
+                    var last: Char? = null
+                    fun select(y: Float, dragging: Boolean) {
+                        val letter = letterAt(y) ?: return
+                        if (letter == last) return
+                        last = letter
+                        currentLetters[letter]?.let { currentOnSelected(letter, it, dragging) }
+                    }
+
+                    down.consume()
+                    select(down.position.y, dragging = false)
+                    while (true) {
+                        val event = awaitPointerEvent()
+                        val change = event.changes.firstOrNull { it.id == down.id } ?: break
+                        if (!change.pressed) break
+                        change.consume()
+                        select(change.position.y, dragging = true)
+                    }
+                }
+            },
+        verticalArrangement = Arrangement.SpaceEvenly,
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        INDEX_LETTERS.forEach { letter ->
+            val enabled = letter in firstIndexByLetter
+            val selected = activeLetter == letter
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth(),
+                contentAlignment = Alignment.Center,
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxHeight()
+                        .aspectRatio(1f)
+                        .then(if (selected) selectedPill else Modifier),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(
+                        text = letter.toString(),
+                        fontSize = 10.sp,
+                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                        color = when {
+                            selected -> Color.White
+                            enabled -> MaterialTheme.colorScheme.onSurfaceVariant
+                            else -> MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.22f)
+                        },
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** Maps accented Latin initials to their base letter and other initials to '#'. */
+private fun artistInitial(title: String): Char {
+    val firstLetter = java.text.Normalizer.normalize(title.trim(), java.text.Normalizer.Form.NFD)
+        .firstOrNull { it.isLetter() }
+        ?.uppercaseChar()
+    return firstLetter?.takeIf { it in 'A'..'Z' } ?: '#'
 }
 
 /**
@@ -2859,6 +3118,8 @@ private fun LazyListScope.renderProjectedLibraryItems(
     sharedTransitionScope: SharedTransitionScope? = null,
     animatedVisibilityScope: AnimatedVisibilityScope? = null,
     reduceAnimation: Boolean = false,
+    /** Right-hand space to keep free (the letter index); cards shrink to fit. */
+    endInset: Dp = PAGE_GUTTER,
 ) {
     val itemSharedKeys = uniqueKeys(items) { keyPrefix + it.item.lazyKey() }
     if (viewMode == LibraryViewMode.GRID) {
@@ -2875,7 +3136,7 @@ private fun LazyListScope.renderProjectedLibraryItems(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = PAGE_GUTTER, vertical = 6.dp),
+                    .padding(start = PAGE_GUTTER, end = endInset, top = 6.dp, bottom = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 rowItems.forEach { (projected, sharedKey) ->
@@ -2928,6 +3189,7 @@ private fun LazyListScope.renderProjectedLibraryItems(
                 dimmed = projected.metadata.isDimmed,
                 onClick = { onShelfItemClick(item) },
                 onLongPress = { onShelfItemLongPress(item) },
+                modifier = Modifier.padding(end = (endInset - PAGE_GUTTER).coerceAtLeast(0.dp)),
                 artworkModifier = Modifier.librarySharedBounds(
                     key = "lib_art:$sharedKey",
                     sharedTransitionScope = sharedTransitionScope,
@@ -3015,6 +3277,8 @@ private fun LibraryFilterChips(
                 selectedIndex = LibraryFilter.entries.indexOf(selectedFilter).coerceAtLeast(0),
                 onSelect = { index -> onFilterSelect(LibraryFilter.entries[index]) },
                 modifier = Modifier.padding(horizontal = PAGE_GUTTER, vertical = 4.dp),
+                // Same material as the dock, following the dock style setting.
+                liquidGlass = true,
             )
         } else {
             val scheme = MaterialTheme.colorScheme

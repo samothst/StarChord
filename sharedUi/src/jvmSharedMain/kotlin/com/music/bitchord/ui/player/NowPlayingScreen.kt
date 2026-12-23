@@ -270,6 +270,7 @@ fun NowPlayingScreen(
     openCommentsNonce: Int = 0,
     onOpenAlbum: (String) -> Unit,
     onOpenArtist: (browseId: String?, name: String) -> Unit,
+    artistNav: PlayerArtistNav? = null,
     onOpenPlaybackSource: () -> Unit,
     onListenTogether: () -> Unit,
     lyrics: List<LyricLine>?,
@@ -2010,6 +2011,7 @@ fun NowPlayingScreen(
                                 }
                             },
                             isVideoPlayback = song.isVideo || (isPodcastEpisode && videoMode),
+                            artistNav = artistNav,
                             reduceAnimation = reduceAnimation,
                             animSpeed = animSpeed,
                             playerActions = playerActions,
