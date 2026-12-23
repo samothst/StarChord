@@ -1231,7 +1231,7 @@ private fun BitChordApp(
     // A Library shelf's "Show all" — the shelf it was opened from, so its own
     // cards can be laid out again as a full-screen grid. See [LibraryGridPage].
     var libraryShowAll by remember { mutableStateOf<HomeShelf?>(null) }
-    var librarySelectedFilter by rememberSaveable { mutableStateOf(LibraryFilter.ALL) }
+    var librarySelectedFilter by rememberSaveable { mutableStateOf(LibraryFilter.ARTISTS) }
     var libraryPlaylistSourceFilter by rememberSaveable { mutableStateOf(PlaylistSourceFilter.ALL) }
     var librarySearchQuery by rememberSaveable { mutableStateOf("") }
     var librarySearchExpanded by rememberSaveable { mutableStateOf(false) }

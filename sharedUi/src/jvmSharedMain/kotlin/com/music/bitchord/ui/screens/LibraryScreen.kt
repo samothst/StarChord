@@ -322,7 +322,7 @@ fun LibraryScreen(
     val hostSpotifyConnected by AppUi.host.spotifyConnected.collectAsStateWithLifecycle()
     val reduceAnimation by AppUi.host.reduceAnimation.collectAsStateWithLifecycle()
     val downloadedLabel = stringResource(Res.string.downloaded)
-    var internalSelectedFilter by rememberSaveable { mutableStateOf(LibraryFilter.ALL) }
+    var internalSelectedFilter by rememberSaveable { mutableStateOf(LibraryFilter.ARTISTS) }
     var internalPlaylistSourceFilter by rememberSaveable { mutableStateOf(PlaylistSourceFilter.ALL) }
     var internalSearchQuery by rememberSaveable { mutableStateOf("") }
     var internalSearchExpanded by rememberSaveable { mutableStateOf(false) }
@@ -481,9 +481,13 @@ fun LibraryScreen(
         }
     }
 
+    var prevSourceFilter by remember { mutableStateOf(effectiveSourceFilter) }
     LaunchedEffect(effectiveSourceFilter) {
-        listState.scrollToItem(0)
-        verticalListState.scrollToItem(0)
+        if (effectiveSourceFilter != prevSourceFilter) {
+            prevSourceFilter = effectiveSourceFilter
+            listState.scrollToItem(0)
+            verticalListState.scrollToItem(0)
+        }
         if (effectiveSourceFilter != LibrarySourceFilter.ALL) {
             updatePlaylistSourceFilter(PlaylistSourceFilter.ALL)
         }
@@ -1637,8 +1641,8 @@ fun LibraryScreen(
                 .zIndex(10f)
                 .fillMaxHeight()
                 .padding(
-                    top = effectiveContentPadding.calculateTopPadding() + 8.dp,
-                    bottom = (effectiveContentPadding.calculateBottomPadding() - 44.dp).coerceAtLeast(0.dp),
+                    top = contentPadding.calculateTopPadding() + 8.dp,
+                    bottom = (contentPadding.calculateBottomPadding() - 44.dp).coerceAtLeast(0.dp),
                     end = LETTER_BAR_END_MARGIN,
                 ),
         )
