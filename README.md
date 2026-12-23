@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://github.com/samothst/ChordPlay/blob/main/Images%2FIcons%2FLogo.png" alt="ChordPlay Logo" width="160" />
+<img src="https://github.com/samothst/StarChord/blob/main/Images%2FIcons%2FLogo.png" alt="StarChord Logo" width="160" />
 
-# ChordPlay
+# StarChord
 
 **An aesthetic YouTube Music client for Android.**
 
 <br/>
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)](LICENSE)
-[![Latest Release](https://img.shields.io/github/v/release/samothst/ChordPlay?style=flat-square&label=Release&color=7C4DFF)](https://github.com/samothst/ChordPlay/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?style=flat-square)](https://github.com/samothst/ChordPlay/releases)
+[![Latest Release](https://img.shields.io/github/v/release/samothst/StarChord?style=flat-square&label=Release&color=7C4DFF)](https://github.com/samothst/StarChord/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?style=flat-square)](https://github.com/samothst/StarChord/releases)
 [![Kotlin Multiplatform](https://img.shields.io/badge/Architecture-Kotlin%20Compose-7F52FF.svg?style=flat-square)](https://kotlinlang.org/)
-[![Reddit](https://img.shields.io/badge/Reddit-r%2FChordPlay-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/r/ChordPlay/)
+[![Reddit](https://img.shields.io/badge/Reddit-r%2FStarChord-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/r/StarChord/)
 
 <br/>
 
@@ -27,9 +27,9 @@
 > [!IMPORTANT]
 > **Lyrics Providers Notice**: If any lyrics provider has an issue with offline lyrics downloads, please message or email at [impemailsyuses@gmail.com](mailto:impemailsyuses@gmail.com).
 >
-> ChordPlay is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
+> StarChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
 
-ChordPlay is a modern, high-performance music client designed for listeners who care about both audio quality and visual craft. Engineered with Jetpack Compose and Kotlin Multiplatform, ChordPlay combines the extensive streaming catalog of YouTube Music with a fluid, tactile interface inspired by modern glassmorphic design systems.
+StarChord is a modern, high-performance music client designed for listeners who care about both audio quality and visual craft. Engineered with Jetpack Compose and Kotlin Multiplatform, StarChord combines the extensive streaming catalog of YouTube Music with a fluid, tactile interface inspired by modern glassmorphic design systems.
 
 > [!NOTE]
 > ChordPlay is developed and maintained by **Shivanshu (code4nigel)**, featuring the original **ChordPlay Design System**, **Global Surface Style Engine** (`Liquid Glass` / `Frost` / `Solid`), **Adaptive Speed Dial & Atomic Media Widgets**, **Living Library** (Source Switcher, 2×3 Hero Grid & Activity Sorting), **Scrolling Player Action Strip & YouTube Comments Sheet**, **Unified Offline Home/Search & OPUS AutoMix**, **Waveform Disk Cache**, **Replay Year**, **ChordPlay Pass**, **Live Stations**, **Melody / Tuner**, **Automix Studio**, **SpacePlay**, **WavePlay**, **Onboarding**, **Your Space**, and modular live-preview settings, built on top of the open-source streaming and audio baseline of [BitChord](https://github.com/kushagrasinghx/BitChord) by Kushagra Singh.
@@ -59,10 +59,10 @@ ChordPlay is a modern, high-performance music client designed for listeners who 
       <td align="center" width="25%"><b>Canvas UI (Alt)</b></td>
     </tr>
     <tr>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_PlayerUI1.jpg" width="220" alt="Player UI" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_PlayerUI1.jpg" width="220" alt="Player UI" /></td>
       <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_player_3.jpg" width="220" alt="Living Player" /></td>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_Canvas_UI.jpg" width="220" alt="Canvas UI" /></td>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_CanvasUI2.jpg" width="220" alt="Canvas UI Alt" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_Canvas_UI.jpg" width="220" alt="Canvas UI" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_CanvasUI2.jpg" width="220" alt="Canvas UI Alt" /></td>
     </tr>
     <tr>
       <td align="center" width="25%"><b>Synced Lyrics</b></td>
@@ -71,8 +71,8 @@ ChordPlay is a modern, high-performance music client designed for listeners who 
       <td align="center" width="25%"><b>Canvas Waveform Player</b></td>
     </tr>
     <tr>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_LyricsUI.jpg" width="220" alt="Synced Lyrics UI" /></td>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_Album%26PlaylistView.jpg" width="220" alt="Album and Playlist View" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_LyricsUI.jpg" width="220" alt="Synced Lyrics UI" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_Album%26PlaylistView.jpg" width="220" alt="Album and Playlist View" /></td>
       <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_settings.jpg" width="220" alt="Settings and Customization" /></td>
       <td valign="top"><img src="Images/UI%20demo%20v3/Screenshot_20261116_180633_ChordPlay.jpg" width="220" alt="Canvas Waveform Player" /></td>
     </tr>
@@ -88,8 +88,8 @@ ChordPlay is a modern, high-performance music client designed for listeners who 
       <td align="center" width="50%"><b>Car Mode Lyrics</b></td>
     </tr>
     <tr>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_Carplay.jpg" width="440" alt="Car Mode UI" /></td>
-      <td valign="top"><img src="Images/UI%20demo%20v3/Chordplay_CarPlayLyricsUI.jpg" width="440" alt="Car Mode Lyrics UI" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_Carplay.jpg" width="440" alt="Car Mode UI" /></td>
+      <td valign="top"><img src="Images/UI%20demo%20v3/ChordPlay_CarPlayLyricsUI.jpg" width="440" alt="Car Mode Lyrics UI" /></td>
     </tr>
   </table>
 </div>
@@ -184,7 +184,7 @@ Join the official ChordPlay community on Reddit to share feedback, report bugs, 
 
 <div align="center">
   <a href="https://www.reddit.com/r/ChordPlay/">
-    <img src="chordplay_banner_reddit.png" alt="Join r/ChordPlay on Reddit" width="760" />
+    <img src="ChordPlay_banner_reddit.png" alt="Join r/ChordPlay on Reddit" width="760" />
   </a>
   <br/>
   <br/>
@@ -207,10 +207,10 @@ Full third-party notices, libraries, vendored UI, fonts, ML models, ported compo
 
 ## Disclaimer & Legal Notice
 
-ChordPlay is an independent, community-driven third-party audio player and client. It is not affiliated with, endorsed by, or connected to Google LLC, YouTube, YouTube Music, Spotify AB, Dolby Laboratories, Deezer, Discord, Telegram, or any of their parent companies.
+StarChord is an independent, community-driven third-party audio player and client. It is not affiliated with, endorsed by, or connected to Google LLC, YouTube, YouTube Music, Spotify AB, Dolby Laboratories, Deezer, Discord, Telegram, or any of their parent companies.
 
 - **Trademarks**: Dolby, Dolby Atmos, and the double-D symbol (`ic_dolby_atmos.xml`) are trademarks of Dolby Laboratories Licensing Corporation. Spotify and the Spotify logo (`spotify_logo.webp`) are trademarks of Spotify AB. YouTube and YouTube Music are trademarks of Google LLC. All trademarks belong to their respective owners.
-- **No Media Hosting**: ChordPlay does not host, upload, or store copyrighted music files. It operates strictly as an interface to scan local device storage or stream media directly from public, public-facing, or user-authenticated APIs.
+- **No Media Hosting**: StarChord does not host, upload, or store copyrighted music files. It operates strictly as an interface to scan local device storage or stream media directly from public, public-facing, or user-authenticated APIs.
 - **Fair Use & API Usage**: This software is created solely for personal research, educational, and fair-use purposes. The user is entirely responsible for ensuring their usage aligns with their local copyright laws and YouTube Terms of Service.
 - **No Ad-Blocking Guarantee**: While ChordPlay focuses on providing a clean listening environment, it does not guarantee permanent bypasses or modifications to commercial third-party platform conditions.
 
