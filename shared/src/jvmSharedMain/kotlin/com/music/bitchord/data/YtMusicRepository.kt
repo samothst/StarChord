@@ -1301,7 +1301,11 @@ object YtMusicRepository {
      * so collecting the full bounded set before publishing is preferable to a
      * shelf that looks complete and silently is not.
      */
-    private suspend fun itemsPaged(browseId: String, params: String? = null): List<ShelfItem> {
+    private suspend fun itemsPaged(
+        browseId: String,
+        params: String? = null,
+        maxPages: Int = MAX_PAGES,
+    ): List<ShelfItem> {
         val out = LinkedHashMap<String, ShelfItem>()
         val seenTokens = HashSet<String>()
         var response = Innertube.browse(browseId, params)
@@ -1313,14 +1317,24 @@ object YtMusicRepository {
                 out.putIfAbsent(key, item)
             }
             val token = parsed.continuation ?: break
-            if (!seenTokens.add(token) || page++ >= MAX_PAGES) break
+            if (!seenTokens.add(token) || page++ >= maxPages) break
             delay(Random.nextLong(CONTINUATION_JITTER_MIN_MS, CONTINUATION_JITTER_MAX_MS))
             response = runCatching { Innertube.browseContinuation(token) }.getOrNull() ?: break
         }
         return out.values.toList()
     }
 
-    private suspend fun libraryItemsPaged(browseId: String): List<ShelfItem> = itemsPaged(browseId, null)
+    private suspend fun libraryItemsPaged(browseId: String): List<ShelfItem> =
+        itemsPaged(
+            browseId = browseId,
+            params = null,
+            // Follow artist feeds beyond the generic ten-page library cap.
+            maxPages = if (browseId == LIBRARY_ARTIST_SUBSCRIPTIONS || browseId == LIBRARY_TRACK_ARTISTS) {
+                MAX_SUBSCRIPTION_PAGES
+            } else {
+                MAX_PAGES
+            },
+        )
 
     private const val PODCASTS_CHIP_PARAMS = "ggMGSgQIDBAD"
     private const val PODCASTS_SEARCH_PARAMS = "EgWKAQJQAWoKEAkQChAFEAMQBA=="
@@ -1329,6 +1343,7 @@ object YtMusicRepository {
     private const val LIBRARY_PODCASTS = "FEmusic_library_non_music_audio_list"
 
     const val MAX_PAGES = 10
+    const val MAX_SUBSCRIPTION_PAGES = 100
     const val MAX_CONTINUATION_PAGES = 100
     private const val CONTINUATION_JITTER_MIN_MS = 80L
     private const val CONTINUATION_JITTER_MAX_MS = 180L
@@ -1358,11 +1373,14 @@ object YtMusicRepository {
      */
     const val PLAYLISTS_SHELF = "Playlists"
 
+    private const val LIBRARY_TRACK_ARTISTS = "FEmusic_library_corpus_track_artists"
+    private const val LIBRARY_ARTIST_SUBSCRIPTIONS = "FEmusic_library_corpus_artists"
+
     private val LIBRARY_FEEDS = listOf(
         PLAYLISTS_SHELF to LIBRARY_PLAYLISTS,
         "Albums" to "FEmusic_liked_albums",
-        "Artists" to "FEmusic_library_corpus_track_artists",
-        "Subscriptions" to "FEmusic_library_corpus_artists",
+        "Artists" to LIBRARY_TRACK_ARTISTS,
+        "Subscriptions" to LIBRARY_ARTIST_SUBSCRIPTIONS,
         "Podcasts" to "FEmusic_library_non_music_audio_list",
     )
 

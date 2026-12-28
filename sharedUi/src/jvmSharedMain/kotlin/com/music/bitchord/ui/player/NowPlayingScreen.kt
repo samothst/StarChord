@@ -271,6 +271,7 @@ fun NowPlayingScreen(
     openCommentsNonce: Int = 0,
     onOpenAlbum: (String) -> Unit,
     onOpenArtist: (browseId: String?, name: String) -> Unit,
+    artistNav: PlayerArtistNav? = null,
     onOpenPlaybackSource: () -> Unit,
     onListenTogether: () -> Unit,
     lyrics: List<LyricLine>?,
@@ -1855,6 +1856,7 @@ fun NowPlayingScreen(
                                 onDownloadSong = onDownloadSong,
                                 onOpenSleepTimer = { overlays.sleepTimer = true },
                                 onOpenAudioOutput = openAudioOutput,
+                                artistNav = artistNav,
                                 horizontalEdgePadding = PLAYER_GUTTER,
                                 modifier = Modifier
                                     .fillMaxWidth()

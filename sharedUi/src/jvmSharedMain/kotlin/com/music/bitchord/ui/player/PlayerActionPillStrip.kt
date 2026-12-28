@@ -46,7 +46,12 @@ import androidx.compose.material.icons.rounded.Bedtime
 import androidx.compose.material.icons.rounded.ChatBubbleOutline
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.Album
 import androidx.compose.material.icons.rounded.HeartBroken
+import androidx.compose.material.icons.rounded.LibraryMusic
+import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.SkipNext
+import androidx.compose.ui.draw.alpha
 import androidx.compose.material.icons.rounded.IosShare
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Videocam
@@ -126,6 +131,22 @@ internal val ACTION_PILL_STRIP_SLOT_HEIGHT = 64.dp
 private val LIKED_ACCENT = Color(0xFFFF3B66)
 private val DOWNLOADED_ACCENT = Color(0xFF34C759)
 
+/**
+ * Shortcuts shown at the start of the scrolling pill strip. The host (the app module) owns the
+ * behaviour: it knows the library, the artist pages and how to start an album.
+ *
+ * [busy] is true while a "next" action is loading, so the buttons can dim and ignore taps.
+ */
+class PlayerArtistNav(
+    val busy: Boolean,
+    val onOpenArtistPage: () -> Unit,
+    /** Null when the track is not on an album: the button is then left out. */
+    val onOpenAlbumPage: (() -> Unit)?,
+    val onOpenInLibrary: () -> Unit,
+    val onNextAlbum: () -> Unit,
+    val onNextArtist: () -> Unit,
+)
+
 sealed interface PlayerDownloadUiState {
     data object Idle : PlayerDownloadUiState
     data object Queued : PlayerDownloadUiState
@@ -183,6 +204,7 @@ internal fun PlayerActionPillStrip(
     modifier: Modifier = Modifier,
     horizontalEdgePadding: Dp = 2.dp,
     downloadState: PlayerDownloadUiState = if (isDownloaded) PlayerDownloadUiState.Downloaded else PlayerDownloadUiState.Idle,
+    artistNav: PlayerArtistNav? = null,
 ) {
     val reduceDynamicBlur by PlayerSettings.reduceDynamicBlur.collectAsStateWithLifecycle()
     val solidSurface by PlayerSettings.solidSurface.collectAsStateWithLifecycle()
@@ -238,7 +260,7 @@ internal fun PlayerActionPillStrip(
     val stripBottomPadding = if (opticalGlassV3) 24.dp else 4.dp
     LazyRow(
         state = listState,
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        horizontalArrangement = Arrangement.spacedBy(if (artistNav != null) 7.dp else 8.dp),
         contentPadding = PaddingValues(
             start = horizontalEdgePadding,
             end = horizontalEdgePadding,
@@ -286,6 +308,154 @@ internal fun PlayerActionPillStrip(
                 }
             },
     ) {
+        if (artistNav != null && !song.isLive && song.artist.isNotBlank()) {
+            val navBusy = artistNav.busy
+            item(key = "nav_artist") {
+                IconOnlyNavGlassPill(
+                    contentDescription = "Open artist page",
+                    enabled = !navBusy,
+                    dimmed = navBusy,
+                    paletteTint = paletteTint,
+                    hazeState = hazeState,
+                    solidSurface = solidSurface,
+                    reduceDynamicBlur = reduceDynamicBlur,
+                    reduceAnimation = reduceAnimation,
+                    isBrightBackdrop = isBrightBackdrop,
+                    minPillWidth = 44.dp,
+                    horizontalPadding = 10.dp,
+                    onClick = {
+                        haptics.play(Haptic.Tap)
+                        artistNav.onOpenArtistPage()
+                    },
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Person,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.92f),
+                        modifier = Modifier.size(18.dp),
+                    )
+                }
+            }
+            artistNav.onOpenAlbumPage?.let { openAlbum ->
+                item(key = "nav_album") {
+                    IconOnlyNavGlassPill(
+                        contentDescription = "Open album page",
+                        enabled = !navBusy,
+                        dimmed = navBusy,
+                        paletteTint = paletteTint,
+                        hazeState = hazeState,
+                        solidSurface = solidSurface,
+                        reduceDynamicBlur = reduceDynamicBlur,
+                        reduceAnimation = reduceAnimation,
+                        isBrightBackdrop = isBrightBackdrop,
+                        minPillWidth = 44.dp,
+                        horizontalPadding = 10.dp,
+                        onClick = {
+                            haptics.play(Haptic.Tap)
+                            openAlbum()
+                        },
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Album,
+                            contentDescription = null,
+                            tint = Color.White.copy(alpha = 0.92f),
+                            modifier = Modifier.size(18.dp),
+                        )
+                    }
+                }
+            }
+            item(key = "nav_library") {
+                IconOnlyNavGlassPill(
+                    contentDescription = "Show artist in library",
+                    enabled = !navBusy,
+                    dimmed = navBusy,
+                    paletteTint = paletteTint,
+                    hazeState = hazeState,
+                    solidSurface = solidSurface,
+                    reduceDynamicBlur = reduceDynamicBlur,
+                    reduceAnimation = reduceAnimation,
+                    isBrightBackdrop = isBrightBackdrop,
+                    minPillWidth = 44.dp,
+                    horizontalPadding = 10.dp,
+                    onClick = {
+                        haptics.play(Haptic.Tap)
+                        artistNav.onOpenInLibrary()
+                    },
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.LibraryMusic,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.92f),
+                        modifier = Modifier.size(18.dp),
+                    )
+                }
+            }
+            item(key = "nav_next_album") {
+                IconOnlyNavGlassPill(
+                    contentDescription = "Play next album",
+                    enabled = !navBusy,
+                    dimmed = navBusy,
+                    paletteTint = paletteTint,
+                    hazeState = hazeState,
+                    solidSurface = solidSurface,
+                    reduceDynamicBlur = reduceDynamicBlur,
+                    reduceAnimation = reduceAnimation,
+                    isBrightBackdrop = isBrightBackdrop,
+                    minPillWidth = 54.dp,
+                    horizontalPadding = 10.dp,
+                    onClick = {
+                        haptics.play(Haptic.Tap)
+                        artistNav.onNextAlbum()
+                    },
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Album,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.92f),
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Icon(
+                        imageVector = Icons.Rounded.SkipNext,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.78f),
+                        modifier = Modifier.size(14.dp),
+                    )
+                }
+            }
+            item(key = "nav_next_artist") {
+                IconOnlyNavGlassPill(
+                    contentDescription = "Play next artist",
+                    enabled = !navBusy,
+                    dimmed = navBusy,
+                    paletteTint = paletteTint,
+                    hazeState = hazeState,
+                    solidSurface = solidSurface,
+                    reduceDynamicBlur = reduceDynamicBlur,
+                    reduceAnimation = reduceAnimation,
+                    isBrightBackdrop = isBrightBackdrop,
+                    minPillWidth = 54.dp,
+                    horizontalPadding = 10.dp,
+                    onClick = {
+                        haptics.play(Haptic.Tap)
+                        artistNav.onNextArtist()
+                    },
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Person,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.92f),
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Icon(
+                        imageVector = Icons.Rounded.SkipNext,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.78f),
+                        modifier = Modifier.size(14.dp),
+                    )
+                }
+            }
+        }
+
         if (signedIn || isOffline) {
             item(key = "like") {
                 SplitLikeDislikeGlassPill(
@@ -1049,5 +1219,142 @@ private fun DownloadProgressRing(
                 )
             }
         }
+    }
+}
+
+@OptIn(ExperimentalHazeMaterialsApi::class)
+@Composable
+private fun IconOnlyNavGlassPill(
+    contentDescription: String,
+    enabled: Boolean,
+    dimmed: Boolean,
+    paletteTint: Color,
+    hazeState: HazeState,
+    solidSurface: Boolean,
+    reduceDynamicBlur: Boolean,
+    reduceAnimation: Boolean,
+    isBrightBackdrop: Boolean,
+    minPillWidth: Dp,
+    horizontalPadding: Dp,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    content: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit,
+) {
+    val interactionSource = remember { MutableInteractionSource() }
+    val pressed by interactionSource.collectIsPressedAsState()
+    val scale by animateFloatAsState(
+        targetValue = if (pressed && enabled) 0.94f else 1f,
+        animationSpec = if (reduceAnimation) {
+            snap()
+        } else {
+            spring(dampingRatio = 0.72f, stiffness = Spring.StiffnessMedium)
+        },
+        label = "navPillScale",
+    )
+    val useSolid = solidSurface || reduceDynamicBlur
+    val opticalGlassV3 by PlayerSettings.opticalGlassV3.collectAsStateWithLifecycle()
+    val pillGlassAccent = remember(isBrightBackdrop, paletteTint) {
+        if (isBrightBackdrop) paletteTint.deepenArtworkTone(0.55f) else paletteTint
+    }
+    val pillGlassMod = PlayerPlatform.host.playerControlGlassModifier(
+        shape = CircleShape,
+        accentColor = pillGlassAccent,
+        showBorder = true,
+        active = false,
+    )
+    val darkBoost = remember(paletteTint) {
+        ((0.22f - paletteTint.luminance()) / 0.22f).coerceIn(0f, 1f)
+    }
+    val surfaceFill = remember(paletteTint, darkBoost, useSolid, isBrightBackdrop, pillGlassMod != null) {
+        when {
+            useSolid -> Brush.verticalGradient(
+                colors = if (isBrightBackdrop) {
+                    val richTint = paletteTint.deepenArtworkTone(0.56f)
+                    listOf(
+                        lerpColor(richTint, paletteTint, 0.22f).copy(alpha = 0.68f),
+                        richTint.copy(alpha = 0.58f),
+                    )
+                } else {
+                    val topLift = 0.22f + 0.20f * darkBoost
+                    val bottomLift = 0.10f + 0.18f * darkBoost
+                    val topAlpha = 0.26f + 0.14f * darkBoost
+                    val bottomAlpha = 0.18f + 0.12f * darkBoost
+                    listOf(
+                        lerpColor(paletteTint, Color.White, topLift).copy(alpha = topAlpha),
+                        lerpColor(paletteTint, Color.White, bottomLift).copy(alpha = bottomAlpha),
+                    )
+                },
+            )
+            pillGlassMod != null -> Brush.verticalGradient(
+                colors = if (isBrightBackdrop) {
+                    listOf(
+                        Color.Black.copy(alpha = 0.16f),
+                        Color.Black.copy(alpha = 0.10f),
+                    )
+                } else {
+                    listOf(Color.Transparent, Color.Transparent)
+                },
+            )
+            else -> Brush.verticalGradient(
+                colors = if (isBrightBackdrop) {
+                    val warmTint = paletteTint.deepenArtworkTone(0.54f)
+                    listOf(
+                        warmTint.copy(alpha = 0.44f),
+                        warmTint.copy(alpha = 0.32f),
+                    )
+                } else {
+                    listOf(
+                        Color.White.copy(alpha = 0.18f + 0.08f * darkBoost),
+                        Color.White.copy(alpha = 0.09f + 0.05f * darkBoost),
+                    )
+                },
+            )
+        }
+    }
+
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = modifier
+            .height(48.dp)
+            .widthIn(min = minPillWidth)
+            .alpha(if (dimmed) 0.5f else 1f)
+            .graphicsLayer {
+                scaleX = scale
+                scaleY = scale
+            }
+            .semantics {
+                role = Role.Button
+                this.contentDescription = contentDescription
+            }
+            .clickable(
+                interactionSource = interactionSource,
+                indication = null,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            ),
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(1.dp, Alignment.CenterHorizontally),
+            modifier = Modifier
+                .height(38.dp)
+                .widthIn(min = minPillWidth)
+                .then(
+                    pillGlassMod ?: Modifier
+                        .clip(CircleShape)
+                        .optimizedHazeEffect(state = hazeState, style = HazeMaterials.ultraThin())
+                        .background(surfaceFill, CircleShape),
+                )
+                .then(
+                    if (pillGlassMod != null && isBrightBackdrop && !opticalGlassV3) {
+                        Modifier.background(Color.Black.copy(alpha = 0.16f), CircleShape)
+                    } else {
+                        Modifier
+                    },
+                )
+                .padding(horizontal = horizontalPadding),
+            content = content,
+        )
     }
 }

@@ -136,6 +136,7 @@ fun FastScroller(
     listState: LazyListState,
     modifier: Modifier = Modifier,
     contentPadding: PaddingValues = PaddingValues(0.dp),
+    showScrollbar: Boolean = true,
     content: @Composable () -> Unit,
 ) {
     val adapter = remember(listState) { LazyListFastScrollAdapter(listState) }
@@ -143,6 +144,7 @@ fun FastScroller(
         adapter = adapter,
         modifier = modifier,
         contentPadding = contentPadding,
+        showScrollbar = showScrollbar,
         content = content,
     )
 }
@@ -171,18 +173,21 @@ private fun FastScrollerBox(
     adapter: FastScrollAdapter,
     modifier: Modifier = Modifier,
     contentPadding: PaddingValues = PaddingValues(0.dp),
+    showScrollbar: Boolean = true,
     content: @Composable () -> Unit,
 ) {
     Box(modifier = modifier) {
         content()
 
-        FastScrollOverlay(
-            adapter = adapter,
-            contentPadding = contentPadding,
-            modifier = Modifier
-                .align(Alignment.CenterEnd)
-                .fillMaxHeight(),
-        )
+        if (showScrollbar) {
+            FastScrollOverlay(
+                adapter = adapter,
+                contentPadding = contentPadding,
+                modifier = Modifier
+                    .align(Alignment.CenterEnd)
+                    .fillMaxHeight(),
+            )
+        }
     }
 }
 
