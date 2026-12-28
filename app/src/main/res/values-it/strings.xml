@@ -1811,7 +1811,7 @@ Abilitando questa opzione accetti questi termini.</string>
     <string name="nav_bar_tabs_subtitle">Scegli e riordina le schede nella barra</string>
     <string name="nav_bar_tabs_note">Cerca resta alla fine; almeno un\'altra scheda deve rimanere attiva.</string>
     <string name="update_ready">Aggiornamento pronto: %1$s</string>
-    <string name="up_to_date">Hai l\x27ultima versione (v%1$s)</string>
+    <string name="up_to_date">Hai l’ultima versione (v%1$s)</string>
     <string name="no_releases_yet">Nessuna versione ancora pubblicata</string>
     <string name="update_check_failed">Controllo aggiornamenti non riuscito</string>
     <string name="language_and_location">Lingua e posizione</string>

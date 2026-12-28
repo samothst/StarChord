@@ -27,6 +27,8 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -258,18 +260,21 @@ internal fun PlayerActionPillStrip(
     // Reserve extra bottom shadow bleed inside the LazyRow's offscreen fade layer so Glass v3
     // dual-layer drop shadows never clip against the viewport bottom edge.
     val stripBottomPadding = if (opticalGlassV3) 24.dp else 4.dp
+    BoxWithConstraints(modifier = modifier.fillMaxWidth()) {
+    val navRowWidth = (maxWidth - horizontalEdgePadding * 2).coerceAtLeast(280.dp)
     LazyRow(
         state = listState,
-        horizontalArrangement = Arrangement.spacedBy(if (artistNav != null) 7.dp else 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
         contentPadding = PaddingValues(
             start = horizontalEdgePadding,
             end = horizontalEdgePadding,
             top = 4.dp,
             bottom = stripBottomPadding,
         ),
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = if (opticalGlassV3) 76.dp else 56.dp)
+            .heightIn(min = if (opticalGlassV3) 78.dp else 58.dp)
             .graphicsLayer {
                 clip = false
                 compositingStrategy = if (canScrollStart || canScrollEnd) {
@@ -310,36 +315,16 @@ internal fun PlayerActionPillStrip(
     ) {
         if (artistNav != null && !song.isLive && song.artist.isNotBlank()) {
             val navBusy = artistNav.busy
-            item(key = "nav_artist") {
-                IconOnlyNavGlassPill(
-                    contentDescription = "Open artist page",
-                    enabled = !navBusy,
-                    dimmed = navBusy,
-                    paletteTint = paletteTint,
-                    hazeState = hazeState,
-                    solidSurface = solidSurface,
-                    reduceDynamicBlur = reduceDynamicBlur,
-                    reduceAnimation = reduceAnimation,
-                    isBrightBackdrop = isBrightBackdrop,
-                    minPillWidth = 44.dp,
-                    horizontalPadding = 10.dp,
-                    onClick = {
-                        haptics.play(Haptic.Tap)
-                        artistNav.onOpenArtistPage()
-                    },
+            item(key = "nav_row") {
+                Row(
+                    modifier = Modifier.width(navRowWidth),
+                    horizontalArrangement = Arrangement.spacedBy(5.dp),
+                    verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Person,
-                        contentDescription = null,
-                        tint = Color.White.copy(alpha = 0.92f),
-                        modifier = Modifier.size(18.dp),
-                    )
-                }
-            }
-            artistNav.onOpenAlbumPage?.let { openAlbum ->
-                item(key = "nav_album") {
-                    IconOnlyNavGlassPill(
-                        contentDescription = "Open album page",
+                    val pillModifier = Modifier.weight(1f)
+                    IconLabelNavGlassPill(
+                        label = "Artiste",
+                        contentDescription = "Open artist page",
                         enabled = !navBusy,
                         dimmed = navBusy,
                         paletteTint = paletteTint,
@@ -348,110 +333,129 @@ internal fun PlayerActionPillStrip(
                         reduceDynamicBlur = reduceDynamicBlur,
                         reduceAnimation = reduceAnimation,
                         isBrightBackdrop = isBrightBackdrop,
-                        minPillWidth = 44.dp,
-                        horizontalPadding = 10.dp,
                         onClick = {
                             haptics.play(Haptic.Tap)
-                            openAlbum()
+                            artistNav.onOpenArtistPage()
                         },
+                        modifier = pillModifier,
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Person,
+                            contentDescription = null,
+                            tint = Color.White.copy(alpha = 0.92f),
+                            modifier = Modifier.size(17.dp),
+                        )
+                    }
+                    artistNav.onOpenAlbumPage?.let { openAlbum ->
+                        IconLabelNavGlassPill(
+                            label = "Album",
+                            contentDescription = "Open album page",
+                            enabled = !navBusy,
+                            dimmed = navBusy,
+                            paletteTint = paletteTint,
+                            hazeState = hazeState,
+                            solidSurface = solidSurface,
+                            reduceDynamicBlur = reduceDynamicBlur,
+                            reduceAnimation = reduceAnimation,
+                            isBrightBackdrop = isBrightBackdrop,
+                            onClick = {
+                                haptics.play(Haptic.Tap)
+                                openAlbum()
+                            },
+                            modifier = pillModifier,
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Album,
+                                contentDescription = null,
+                                tint = Color.White.copy(alpha = 0.92f),
+                                modifier = Modifier.size(17.dp),
+                            )
+                        }
+                    }
+                    IconLabelNavGlassPill(
+                        label = "Biblio",
+                        contentDescription = "Show artist in library",
+                        enabled = !navBusy,
+                        dimmed = navBusy,
+                        paletteTint = paletteTint,
+                        hazeState = hazeState,
+                        solidSurface = solidSurface,
+                        reduceDynamicBlur = reduceDynamicBlur,
+                        reduceAnimation = reduceAnimation,
+                        isBrightBackdrop = isBrightBackdrop,
+                        onClick = {
+                            haptics.play(Haptic.Tap)
+                            artistNav.onOpenInLibrary()
+                        },
+                        modifier = pillModifier,
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.LibraryMusic,
+                            contentDescription = null,
+                            tint = Color.White.copy(alpha = 0.92f),
+                            modifier = Modifier.size(17.dp),
+                        )
+                    }
+                    IconLabelNavGlassPill(
+                        label = "Alb. suiv.",
+                        contentDescription = "Play next album",
+                        enabled = !navBusy,
+                        dimmed = navBusy,
+                        paletteTint = paletteTint,
+                        hazeState = hazeState,
+                        solidSurface = solidSurface,
+                        reduceDynamicBlur = reduceDynamicBlur,
+                        reduceAnimation = reduceAnimation,
+                        isBrightBackdrop = isBrightBackdrop,
+                        onClick = {
+                            haptics.play(Haptic.Tap)
+                            artistNav.onNextAlbum()
+                        },
+                        modifier = pillModifier,
                     ) {
                         Icon(
                             imageVector = Icons.Rounded.Album,
                             contentDescription = null,
                             tint = Color.White.copy(alpha = 0.92f),
-                            modifier = Modifier.size(18.dp),
+                            modifier = Modifier.size(17.dp),
+                        )
+                        Icon(
+                            imageVector = Icons.Rounded.SkipNext,
+                            contentDescription = null,
+                            tint = Color.White.copy(alpha = 0.78f),
+                            modifier = Modifier.size(13.dp),
                         )
                     }
-                }
-            }
-            item(key = "nav_library") {
-                IconOnlyNavGlassPill(
-                    contentDescription = "Show artist in library",
-                    enabled = !navBusy,
-                    dimmed = navBusy,
-                    paletteTint = paletteTint,
-                    hazeState = hazeState,
-                    solidSurface = solidSurface,
-                    reduceDynamicBlur = reduceDynamicBlur,
-                    reduceAnimation = reduceAnimation,
-                    isBrightBackdrop = isBrightBackdrop,
-                    minPillWidth = 44.dp,
-                    horizontalPadding = 10.dp,
-                    onClick = {
-                        haptics.play(Haptic.Tap)
-                        artistNav.onOpenInLibrary()
-                    },
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.LibraryMusic,
-                        contentDescription = null,
-                        tint = Color.White.copy(alpha = 0.92f),
-                        modifier = Modifier.size(18.dp),
-                    )
-                }
-            }
-            item(key = "nav_next_album") {
-                IconOnlyNavGlassPill(
-                    contentDescription = "Play next album",
-                    enabled = !navBusy,
-                    dimmed = navBusy,
-                    paletteTint = paletteTint,
-                    hazeState = hazeState,
-                    solidSurface = solidSurface,
-                    reduceDynamicBlur = reduceDynamicBlur,
-                    reduceAnimation = reduceAnimation,
-                    isBrightBackdrop = isBrightBackdrop,
-                    minPillWidth = 54.dp,
-                    horizontalPadding = 10.dp,
-                    onClick = {
-                        haptics.play(Haptic.Tap)
-                        artistNav.onNextAlbum()
-                    },
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Album,
-                        contentDescription = null,
-                        tint = Color.White.copy(alpha = 0.92f),
-                        modifier = Modifier.size(18.dp),
-                    )
-                    Icon(
-                        imageVector = Icons.Rounded.SkipNext,
-                        contentDescription = null,
-                        tint = Color.White.copy(alpha = 0.78f),
-                        modifier = Modifier.size(14.dp),
-                    )
-                }
-            }
-            item(key = "nav_next_artist") {
-                IconOnlyNavGlassPill(
-                    contentDescription = "Play next artist",
-                    enabled = !navBusy,
-                    dimmed = navBusy,
-                    paletteTint = paletteTint,
-                    hazeState = hazeState,
-                    solidSurface = solidSurface,
-                    reduceDynamicBlur = reduceDynamicBlur,
-                    reduceAnimation = reduceAnimation,
-                    isBrightBackdrop = isBrightBackdrop,
-                    minPillWidth = 54.dp,
-                    horizontalPadding = 10.dp,
-                    onClick = {
-                        haptics.play(Haptic.Tap)
-                        artistNav.onNextArtist()
-                    },
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Person,
-                        contentDescription = null,
-                        tint = Color.White.copy(alpha = 0.92f),
-                        modifier = Modifier.size(18.dp),
-                    )
-                    Icon(
-                        imageVector = Icons.Rounded.SkipNext,
-                        contentDescription = null,
-                        tint = Color.White.copy(alpha = 0.78f),
-                        modifier = Modifier.size(14.dp),
-                    )
+                    IconLabelNavGlassPill(
+                        label = "Art. suiv.",
+                        contentDescription = "Play next artist",
+                        enabled = !navBusy,
+                        dimmed = navBusy,
+                        paletteTint = paletteTint,
+                        hazeState = hazeState,
+                        solidSurface = solidSurface,
+                        reduceDynamicBlur = reduceDynamicBlur,
+                        reduceAnimation = reduceAnimation,
+                        isBrightBackdrop = isBrightBackdrop,
+                        onClick = {
+                            haptics.play(Haptic.Tap)
+                            artistNav.onNextArtist()
+                        },
+                        modifier = pillModifier,
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Person,
+                            contentDescription = null,
+                            tint = Color.White.copy(alpha = 0.92f),
+                            modifier = Modifier.size(17.dp),
+                        )
+                        Icon(
+                            imageVector = Icons.Rounded.SkipNext,
+                            contentDescription = null,
+                            tint = Color.White.copy(alpha = 0.78f),
+                            modifier = Modifier.size(13.dp),
+                        )
+                    }
                 }
             }
         }
@@ -695,6 +699,7 @@ internal fun PlayerActionPillStrip(
                 },
             )
         }
+    }
     }
 }
 
@@ -1224,7 +1229,8 @@ private fun DownloadProgressRing(
 
 @OptIn(ExperimentalHazeMaterialsApi::class)
 @Composable
-private fun IconOnlyNavGlassPill(
+private fun IconLabelNavGlassPill(
+    label: String,
     contentDescription: String,
     enabled: Boolean,
     dimmed: Boolean,
@@ -1234,11 +1240,9 @@ private fun IconOnlyNavGlassPill(
     reduceDynamicBlur: Boolean,
     reduceAnimation: Boolean,
     isBrightBackdrop: Boolean,
-    minPillWidth: Dp,
-    horizontalPadding: Dp,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    content: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit,
+    iconContent: @Composable androidx.compose.foundation.layout.RowScope.() -> Unit,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
@@ -1315,8 +1319,7 @@ private fun IconOnlyNavGlassPill(
     Box(
         contentAlignment = Alignment.Center,
         modifier = modifier
-            .height(48.dp)
-            .widthIn(min = minPillWidth)
+            .height(50.dp)
             .alpha(if (dimmed) 0.5f else 1f)
             .graphicsLayer {
                 scaleX = scale
@@ -1334,12 +1337,12 @@ private fun IconOnlyNavGlassPill(
                 onClick = onClick,
             ),
     ) {
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(1.dp, Alignment.CenterHorizontally),
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(1.dp, Alignment.CenterVertically),
             modifier = Modifier
-                .height(38.dp)
-                .widthIn(min = minPillWidth)
+                .fillMaxWidth()
+                .height(46.dp)
                 .then(
                     pillGlassMod ?: Modifier
                         .clip(CircleShape)
@@ -1353,8 +1356,26 @@ private fun IconOnlyNavGlassPill(
                         Modifier
                     },
                 )
-                .padding(horizontal = horizontalPadding),
-            content = content,
-        )
+                .padding(horizontal = 3.dp),
+        ) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(1.dp, Alignment.CenterHorizontally),
+                verticalAlignment = Alignment.CenterVertically,
+                content = iconContent,
+            )
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelSmall.copy(
+                    fontSize = 10.sp,
+                    lineHeight = 11.sp,
+                    fontWeight = FontWeight.Medium,
+                    letterSpacing = (-0.1).sp,
+                ),
+                color = Color.White.copy(alpha = 0.90f),
+                maxLines = 1,
+                softWrap = false,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
     }
 }

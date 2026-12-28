@@ -6,7 +6,7 @@
     <string name="download_channel_description">Chansons enregistrées dans votre dossier Musique</string>
     <string name="download_notification_title">Téléchargement</string>
     <string name="download_notification_starting">Démarrage</string>
-    <string name="download_notification_queued">%1$s · %2$d de plus en file d\'attente</string>
+    <string name="download_notification_queued">%1$s · %2$d de plus en file d’attente</string>
     <string name="upload_channel_name">Envois</string>
     <string name="upload_channel_description">Titres envoyés vers ton serveur WebDAV</string>
     <string name="upload_notification_title">Envoi en cours</string>
@@ -31,8 +31,8 @@
     <string name="downloads">Téléchargements</string>
     <string name="downloaded_songs">Chansons téléchargées</string>
     <string name="local_music">Musique locale</string>
-    <string name="audio_files_on_device">Fichiers audio sur l\'appareil</string>
-    <string name="on_device">Sur l\'appareil</string>
+    <string name="audio_files_on_device">Fichiers audio sur l’appareil</string>
+    <string name="on_device">Sur l’appareil</string>
     <string name="playlists">Playlists</string>
     <string name="new_playlist">Nouvelle playlist</string>
     <string name="saved_to_youtube_music">Enregistrée sur YouTube Music</string>
@@ -65,15 +65,15 @@
     <string name="songs">Chansons</string>
     <string name="artists">Artistes</string>
     <string name="albums">Albums</string>
-    <string name="no_album_metadata">Aucun de ces titres n\'indique son album.</string>
+    <string name="no_album_metadata">Aucun de ces titres n’indique son album.</string>
     <string name="search_empty">Recherchez des millions de chansons sur YouTube Music.</string>
     <string name="recent_searches">Recherches récentes</string>
     <string name="clear">Effacer</string>
     <string name="search_hint">Artistes, chansons, paroles et plus</string>
     <string name="recent_search_edit">Modifier « %1$s »</string>
     <string name="recent_search_remove">Retirer « %1$s » des recherches récentes</string>
-    <string name="storage_required_save">L\'accès au stockage est nécessaire pour enregistrer les chansons</string>
-    <string name="storage_required_read">L\'autorisation de stockage est requise pour lire les fichiers audio locaux</string>
+    <string name="storage_required_save">L’accès au stockage est nécessaire pour enregistrer les chansons</string>
+    <string name="storage_required_read">L’autorisation de stockage est requise pour lire les fichiers audio locaux</string>
     <string name="sharing_coming_soon">Le partage arrive bientôt</string>
     <string name="already_downloaded">Déjà téléchargé</string>
     <plurals name="downloading_song_count">
@@ -97,13 +97,13 @@
     <string name="now_playing">Lecture en cours</string>
     <string name="selected">Sélectionné</string>
     <string name="password">Mot de passe</string>
-    <string name="username">Nom d\'utilisateur</string>
+    <string name="username">Nom d’utilisateur</string>
     <string name="login_failed">Échec de la connexion</string>
     <string name="song_cache_cleared">Cache des chansons vidé</string>
     <string name="image_cache_cleared">Cache des images vidé</string>
     <string name="no_equalizer">Aucun égaliseur système sur cet appareil</string>
     <string name="no_dolby_atmos">Aucun panneau Dolby Atmos sur cet appareil</string>
-    <string name="dolby_atmos_open_failed">Impossible d\'ouvrir les paramètres Dolby Atmos</string>
+    <string name="dolby_atmos_open_failed">Impossible d’ouvrir les paramètres Dolby Atmos</string>
     <string name="update_available">Mise à jour disponible : v%1$s</string>
     <string name="software_update">Mise à jour logicielle</string>
     <string name="update_available_body">ChordPlay %1$s est disponible au téléchargement.</string>
@@ -122,26 +122,26 @@
     <string name="sign_in_discord">Se connecter à Discord</string>
     <string name="personalized_recommendations">Recevez des recommandations personnalisées</string>
     <string name="play_next">Lire ensuite</string>
-    <string name="queue">File d\'attente</string>
+    <string name="queue">File d’attente</string>
     <string name="source_setup_required">Appuyez pour terminer la configuration</string>
     <string name="source_unreachable">Inaccessible pour le moment · %1$s</string>
     <string name="checking">Vérification…</string>
     <string name="failed">Échec</string>
     <string name="widget_square_label">Lecture en cours 2×2</string>
     <string name="widget_wide_label">Lecture en cours 4×2</string>
-    <string name="widget_square_description">Pochette d\'album avec les commandes de lecture, en carré.</string>
-    <string name="widget_wide_description">Pochette d\'album avec le titre et les commandes de lecture, pleine largeur.</string>
+    <string name="widget_square_description">Pochette d’album avec les commandes de lecture, en carré.</string>
+    <string name="widget_wide_description">Pochette d’album avec le titre et les commandes de lecture, pleine largeur.</string>
     <string name="widget_play">Lecture</string>
     <string name="widget_pause">Pause</string>
     <string name="widget_next">Suivant</string>
     <string name="widget_previous">Précédent</string>
-    <string name="widget_artwork">Pochette d\'album</string>
-    <string name="widget_nothing_played">Rien n\'a encore été joué</string>
+    <string name="widget_artwork">Pochette d’album</string>
+    <string name="widget_nothing_played">Rien n’a encore été joué</string>
     <string name="widget_open_bitchord">Ouvrir ChordPlay</string>
     <string name="widget_preview_title">Titre de la chanson</string>
     <string name="widget_preview_artist">Artiste</string>
     <string name="widget_pill_label">Lecture en cours 4×1</string>
-    <string name="widget_pill_description">Le titre avec J\'aime, lecture aléatoire et commandes de lecture, sur une seule ligne.</string>
+    <string name="widget_pill_description">Le titre avec J’aime, lecture aléatoire et commandes de lecture, sur une seule ligne.</string>
     <string name="widget_preview_pill">Titre de la chanson - Artiste</string>
     <string name="download_quality">Qualité de téléchargement</string>
     <string name="download_wifi_only">Télécharger uniquement en Wi-Fi</string>
@@ -153,9 +153,9 @@
     <string name="replay_subtitle">Vos meilleures chansons, artistes, albums et genres</string>
     <string name="work_out_genres">Déterminer les genres</string>
     <string name="export_data">Exporter les données</string>
-    <string name="export_data_subtitle">Paramètres et historique d\'écoute, en un fichier JSON</string>
+    <string name="export_data_subtitle">Paramètres et historique d’écoute, en un fichier JSON</string>
     <string name="import_data">Importer des données</string>
-    <string name="import_data_subtitle">Remplace les paramètres et l\'historique sur cet appareil</string>
+    <string name="import_data_subtitle">Remplace les paramètres et l’historique sur cet appareil</string>
     <string name="import_backup_title">Importer une sauvegarde ?</string>
     <string name="choose_file">Choisir un fichier</string>
     <string name="top_artists">Meilleurs artistes</string>
@@ -163,7 +163,7 @@
     <string name="top_genres">Meilleurs genres</string>
     <string name="cancel_all">Tout annuler</string>
     <string name="language">Langue</string>
-    <string name="app_language">Langue de l\'application</string>
+    <string name="app_language">Langue de l’application</string>
     <string name="app_language_description">Choisissez la langue utilisée par ChordPlay.</string>
     <string name="english">Anglais</string>
     <string name="spanish">Espagnol</string>
@@ -183,8 +183,8 @@
     <string name="show_all">Tout afficher</string>
     <string name="grid_view">Grille</string>
     <string name="list_view">Liste</string>
-    <string name="switch_to_grid_view">Passer à l\'affichage en grille</string>
-    <string name="switch_to_list_view">Passer à l\'affichage en liste</string>
+    <string name="switch_to_grid_view">Passer à l’affichage en grille</string>
+    <string name="switch_to_list_view">Passer à l’affichage en liste</string>
     <string name="audio_quality">Qualité audio</string>
     <string name="playback">Lecture</string>
     <string name="appearance">Apparence</string>
@@ -200,17 +200,17 @@
     <string name="crossfade_subtitle">Fond une piste dans la suivante</string>
     <string name="automix">Automix [BÊTA]</string>
     <string name="skip_silence">Ignorer les silences</string>
-    <string name="skip_silence_subtitle">Coupe les silences de plus d\'une seconde</string>
+    <string name="skip_silence_subtitle">Coupe les silences de plus d’une seconde</string>
     <string name="skip_silence_float_subtitle">Indisponible avec la sortie flottante 32 bits</string>
     <string name="equalizer">Égaliseur</string>
     <string name="equalizer_subtitle">Le panneau système de votre appareil</string>
     <string name="show_nerd_stats">Afficher les statistiques techniques</string>
-    <string name="show_nerd_stats_subtitle">Codec, débit et fréquence d\'échantillonnage sur le lecteur</string>
+    <string name="show_nerd_stats_subtitle">Codec, débit et fréquence d’échantillonnage sur le lecteur</string>
     <string name="theme">Thème</string>
     <string name="reduce_animation">Réduire les animations</string>
     <string name="reduce_animation_subtitle">Fige le dégradé du lecteur principal au lieu de le faire dériver</string>
     <string name="reduce_dynamic_blur">Réduire le flou dynamique</string>
-    <string name="reduce_dynamic_blur_subtitle">Remplace le verre dépoli par des couleurs unies dans toute l\'application</string>
+    <string name="reduce_dynamic_blur_subtitle">Remplace le verre dépoli par des couleurs unies dans toute l’application</string>
     <string name="full_screen_cover_art">Pochette plein écran</string>
     <string name="animated_cover_art">Pochette animée</string>
     <string name="synced_lyrics">Paroles synchronisées</string>
@@ -218,13 +218,13 @@
     <string name="lyrics_sources">Sources des paroles</string>
     <string name="song_cache_limit">Limite du cache des chansons</string>
     <string name="clear_song_cache">Vider le cache des chansons</string>
-    <string name="clear_song_cache_subtitle">Libère l\'espace utilisé par l\'audio téléchargé</string>
+    <string name="clear_song_cache_subtitle">Libère l’espace utilisé par l’audio téléchargé</string>
     <string name="clear_image_cache">Vider le cache des images</string>
-    <string name="clear_image_cache_subtitle">Libère l\'espace utilisé par les pochettes d\'album</string>
+    <string name="clear_image_cache_subtitle">Libère l’espace utilisé par les pochettes d’album</string>
     <string name="play_next_on_swipe">Lire ensuite en glissant</string>
     <string name="dont_repeat_songs">Ne pas répéter les chansons dans la session actuelle</string>
     <string name="stop_music_on_close">Arrêter la musique en fermant depuis les récents</string>
-    <string name="stop_music_on_close_subtitle">Arrête la lecture lorsque l\'application est retirée des récents</string>
+    <string name="stop_music_on_close_subtitle">Arrête la lecture lorsque l’application est retirée des récents</string>
     <string name="hide_volume_bar">Masquer la barre de volume</string>
     <string name="hide_volume_bar_subtitle">Retire le curseur de volume du lecteur principal</string>
     <string name="hide_song_status">Masquer le statut du titre</string>
@@ -238,11 +238,11 @@
     <string name="system">Système</string>
     <string name="light">Clair</string>
     <string name="dark">Sombre</string>
-    <string name="full_screen_cover_art_subtitle">Étend la pochette jusqu\'aux bords du lecteur au lieu d\'un carré</string>
-    <string name="animated_cover_art_subtitle">Lit la vidéo en boucle que proposent certaines sorties au lieu d\'une pochette fixe</string>
+    <string name="full_screen_cover_art_subtitle">Étend la pochette jusqu’aux bords du lecteur au lieu d’un carré</string>
+    <string name="animated_cover_art_subtitle">Lit la vidéo en boucle que proposent certaines sorties au lieu d’une pochette fixe</string>
     <string name="dont_repeat_songs_subtitle">La lecture automatique ne proposera pas une chanson déjà jouée ou suggérée pendant cette session</string>
     <string name="download_quality_subtitle">%1$s par piste, quelle que soit la connexion</string>
-    <string name="filter_non_music_audio">Filtrer l\'audio non musical</string>
+    <string name="filter_non_music_audio">Filtrer l’audio non musical</string>
     <string name="filter_non_music_audio_subtitle">Masque les extraits de moins de 30 secondes, les fichiers WAV, les notes vocales, les enregistrements et les sons système</string>
     <string name="performance">Performance</string>
     <string name="high_performance_mode">Mode haute performance</string>
@@ -250,11 +250,11 @@
     <string name="high_performance_active">%1$d Hz demandés. Android peut le réduire si nécessaire.</string>
     <string name="beta">Bêta</string>
     <string name="refresh_rate">Taux de rafraîchissement</string>
-    <string name="high_performance_before_enabling">Avant d\'activer</string>
-    <string name="high_performance_battery_warning">Réglez d\'abord l\'utilisation de la batterie de ChordPlay sur Illimitée. Des taux de rafraîchissement plus élevés consomment plus de batterie, de CPU et de GPU, et peuvent faire chauffer votre appareil.</string>
+    <string name="high_performance_before_enabling">Avant d’activer</string>
+    <string name="high_performance_battery_warning">Réglez d’abord l’utilisation de la batterie de ChordPlay sur Illimitée. Des taux de rafraîchissement plus élevés consomment plus de batterie, de CPU et de GPU, et peuvent faire chauffer votre appareil.</string>
     <string name="open_battery_settings">Ouvrir les paramètres de batterie</string>
     <string name="enable_high_performance_title">Activer le mode haute performance ?</string>
-    <string name="enable_high_performance_confirmation">Activez-le seulement si l\'utilisation de la batterie de ChordPlay est réglée sur Illimitée. Android peut tout de même limiter le taux de rafraîchissement lorsque l\'appareil est chaud ou en manque d\'énergie.</string>
+    <string name="enable_high_performance_confirmation">Activez-le seulement si l’utilisation de la batterie de ChordPlay est réglée sur Illimitée. Android peut tout de même limiter le taux de rafraîchissement lorsque l’appareil est chaud ou en manque d’énergie.</string>
     <string name="enable">Activer</string>
     <string name="not_yet">Pas encore</string>
     <string name="activity">Activité</string>
@@ -264,7 +264,7 @@
     <string name="activity_name_message">Ce qui suit le verbe sur le profil. Laissez vide pour utiliser %1$s.</string>
     <string name="activity_playing">Lecture</string>
     <string name="activity_watching">Visionnage</string>
-    <string name="add_to_queue">Ajouter à la file d\'attente</string>
+    <string name="add_to_queue">Ajouter à la file d’attente</string>
     <string name="after_this_song">Après cette chanson</string>
     <string name="always_on">Toujours activé</string>
     <string name="api_token">Jeton API</string>
@@ -272,11 +272,11 @@
     <string name="back_in_future_version">De retour dans une future version</string>
     <string name="buttons">Boutons</string>
     <string name="clear_name">Effacer le nom</string>
-    <string name="connect_account_first">Connectez d\'abord un compte</string>
+    <string name="connect_account_first">Connectez d’abord un compte</string>
     <string name="connected_presence_off">Connecté, présence désactivée</string>
     <string name="copy_log">Copier le journal</string>
     <string name="couldnt_find">Impossible de trouver %1$s</string>
-    <string name="couldnt_open_link">Impossible d\'ouvrir ce lien</string>
+    <string name="couldnt_open_link">Impossible d’ouvrir ce lien</string>
     <string name="create_playlist">Créer une playlist</string>
     <string name="customize_card">Personnaliser la carte</string>
     <string name="customize_card_subtitle">Statut, texte et les deux boutons</string>
@@ -286,15 +286,15 @@
     <string name="discord_account">Compte Discord</string>
     <string name="discord_button_variables">{song_name}, {artist_name} et {album_name} sont remplacés par la piste en cours.</string>
     <string name="discord_buttons_footer">{song_name}, {artist_name} et {album_name} sont remplacés par la piste. Le premier bouton ouvre la chanson sur YouTube Music et le second ouvre ce projet.</string>
-    <string name="discord_presence_footer">La carte se met à jour lorsque la piste, la position ou l\'état de lecture change. Elle s\'efface à l\'arrêt de la lecture.</string>
+    <string name="discord_presence_footer">La carte se met à jour lorsque la piste, la position ou l’état de lecture change. Elle s’efface à l’arrêt de la lecture.</string>
     <string name="discord_show_audio_quality">Afficher la qualité audio</string>
     <string name="discord_show_audio_quality_subtitle">Caractéristiques Hi-Res, sans perte et Dolby sur la carte de statut</string>
-    <string name="discord_sign_in_footer">La connexion ouvre la page de connexion de Discord. Rien n\'est saisi dans ChordPlay.</string>
+    <string name="discord_sign_in_footer">La connexion ouvre la page de connexion de Discord. Rien n’est saisi dans ChordPlay.</string>
     <string name="discord_token">Jeton Discord</string>
-    <string name="discord_token_description">Collez le jeton de votre compte Discord. Il reste chiffré sur cet appareil et n\'est envoyé qu\'à Discord.</string>
+    <string name="discord_token_description">Collez le jeton de votre compte Discord. Il reste chiffré sur cet appareil et n’est envoyé qu’à Discord.</string>
     <string name="discord_token_rejected">Discord a rejeté ce jeton.</string>
-    <string name="discord_token_warning">Discord ne propose pas d\'API permettant à une application de définir votre présence. Cette fonctionnalité se connecte donc avec votre compte et utilise le protocole de Discord. Votre jeton reste chiffré sur cet appareil et n\'est envoyé qu\'à Discord. Il donne accès à l\'ensemble de votre compte, et automatiser un compte enfreint les conditions d\'utilisation de Discord. N\'utilisez cette fonctionnalité que si vous acceptez ce risque.</string>
-    <string name="dislike">Je n\'aime pas</string>
+    <string name="discord_token_warning">Discord ne propose pas d’API permettant à une application de définir votre présence. Cette fonctionnalité se connecte donc avec votre compte et utilise le protocole de Discord. Votre jeton reste chiffré sur cet appareil et n’est envoyé qu’à Discord. Il donne accès à l’ensemble de votre compte, et automatiser un compte enfreint les conditions d’utilisation de Discord. N’utilisez cette fonctionnalité que si vous acceptez ce risque.</string>
+    <string name="dislike">Je n’aime pas</string>
     <string name="done">Terminé</string>
     <string name="download">Télécharger</string>
     <string name="download_quality_dialog_subtitle">Pour les fichiers conservés sur cet appareil</string>
@@ -331,7 +331,7 @@
     <string name="no_youtube_music_results">Aucun résultat de YouTube Music</string>
     <string name="library_empty">Votre bibliothèque est encore vide</string>
     <string name="history_sign_in_required">Connectez-vous pour voir ce que vous avez écouté</string>
-    <string name="history_empty">Rien n\'a encore été joué</string>
+    <string name="history_empty">Rien n’a encore été joué</string>
     <string name="no_results">Aucun résultat</string>
     <string name="downloaded_playlist_empty">Il ne reste plus rien de cette playlist sur cet appareil</string>
     <string name="no_local_audio_found">Aucun fichier audio trouvé sur cet appareil</string>
@@ -361,8 +361,8 @@
     </plurals>
     <string name="your_playlists">Vos playlists</string>
     <string name="who_can_see_it">Qui peut la voir</string>
-    <string name="about_artist">À propos de l\'artiste</string>
-    <string name="about_album">À propos de l\'album</string>
+    <string name="about_artist">À propos de l’artiste</string>
+    <string name="about_album">À propos de l’album</string>
     <string name="nothing_matches">Rien ne correspond à “%1$s”</string>
     <string name="close_search">Fermer la recherche</string>
     <string name="less">Moins</string>
@@ -378,8 +378,8 @@
         <item quantity="other">%1$d chansons seront lues ensuite</item>
     </plurals>
     <plurals name="songs_added_to_queue">
-        <item quantity="one">%1$d chanson ajoutée à la file d\'attente</item>
-        <item quantity="other">%1$d chansons ajoutées à la file d\'attente</item>
+        <item quantity="one">%1$d chanson ajoutée à la file d’attente</item>
+        <item quantity="other">%1$d chansons ajoutées à la file d’attente</item>
     </plurals>
     <plurals name="log_copied_line_count">
         <item quantity="one">Journal copié · %1$d ligne</item>
@@ -390,12 +390,12 @@
     <string name="lastfm_login_description">Connectez-vous avec votre compte Last.fm pour activer le scrobbling.</string>
     <string name="lastfm_now_playing_subtitle">Met à jour Last.fm avec ce que vous écoutez</string>
     <string name="lead_with_song">Mettre la chanson en avant</string>
-    <string name="lead_with_song_subtitle">Place le titre sur la ligne en gras au lieu de l\'artiste</string>
-    <string name="like">J\'aime</string>
+    <string name="lead_with_song_subtitle">Place le titre sur la ligne en gras au lieu de l’artiste</string>
+    <string name="like">J’aime</string>
     <string name="listenbrainz_token">Jeton ListenBrainz</string>
     <string name="listenbrainz_token_description">Collez votre jeton utilisateur ListenBrainz pour activer le scrobbling.</string>
-    <string name="listening_history">Historique d\'écoute</string>
-    <string name="lyrics_sources_order">Les sources sont testées dans cet ordre. Faites-les glisser pour les réorganiser. La première source où les paroles sont trouvées l\'emporte, sauf si les paroles par syllabe sont prioritaires.</string>
+    <string name="listening_history">Historique d’écoute</string>
+    <string name="lyrics_sources_order">Les sources sont testées dans cet ordre. Faites-les glisser pour les réorganiser. La première source où les paroles sont trouvées l’emporte, sauf si les paroles par syllabe sont prioritaires.</string>
     <string name="max_delay">Délai maximal</string>
     <string name="max_delay_subtitle">Délai maximal de scrobbling, en secondes</string>
     <string name="min_song_duration">Durée minimale de la chanson</string>
@@ -406,26 +406,26 @@
     <string name="no_tracks_here">Aucun titre ici</string>
     <string name="not_connected">Non connecté</string>
     <string name="one_hour">1 heure</string>
-    <string name="open_album">Ouvrir l\'album</string>
-    <string name="open_artist">Ouvrir l\'artiste</string>
+    <string name="open_album">Ouvrir l’album</string>
+    <string name="open_artist">Ouvrir l’artiste</string>
     <string name="pause_after_a_while">Mettre la lecture en pause après un moment</string>
     <string name="pause_after_song">Pause à la fin de cette chanson</string>
     <string name="pause_countdown">%1$s avant la pause de la lecture</string>
-    <string name="play_to_preview">Lancez la lecture de quelque chose pour remplir l\'aperçu.</string>
+    <string name="play_to_preview">Lancez la lecture de quelque chose pour remplir l’aperçu.</string>
     <string name="playlist_name">Nom de la playlist</string>
     <string name="presence">Présence</string>
     <string name="preview">Aperçu</string>
     <string name="prioritize_syllable_lyrics">Prioriser les paroles par syllabe</string>
-    <string name="prioritize_syllable_lyrics_subtitle">Continue de chercher au-delà d\'une correspondance synchronisée par ligne pour des paroles mot à mot</string>
+    <string name="prioritize_syllable_lyrics_subtitle">Continue de chercher au-delà d’une correspondance synchronisée par ligne pour des paroles mot à mot</string>
     <string name="quality_hourly">%1$s · %2$s</string>
     <string name="quality_per_track">%1$s · %2$s par piste</string>
-    <string name="queued">En file d\'attente</string>
+    <string name="queued">En file d’attente</string>
     <string name="remove">Retirer</string>
-    <string name="remove_from_liked">Retirer de Musique que j\'aime</string>
+    <string name="remove_from_liked">Retirer de Musique que j’aime</string>
     <string name="remove_from_playlist">Retirer de cette playlist</string>
     <string name="rename_playlist">Renommer la playlist</string>
     <string name="reorder_songs">Réorganiser les titres</string>
-    <string name="reorder_failed">Impossible d\'enregistrer le nouvel ordre</string>
+    <string name="reorder_failed">Impossible d’enregistrer le nouvel ordre</string>
     <string name="playlist_reordered">Ordre de la playlist enregistré</string>
     <string name="save_order">Enregistrer</string>
     <string name="reset_to_default">Réinitialiser par défaut</string>
@@ -446,18 +446,18 @@
     <string name="share">Partager</string>
     <string name="sharing_as">Partage en tant que @%1$s</string>
     <string name="sharing_listens">Partage de vos écoutes</string>
-    <string name="show_what_playing">Afficher ce que j\'écoute</string>
+    <string name="show_what_playing">Afficher ce que j’écoute</string>
     <string name="signed_in_as">Connecté en tant que %1$s</string>
     <string name="signing_in">Connexion en cours…</string>
     <string name="sleep_timer">Minuteur de veille</string>
-    <string name="sources_no_lossless">Aucune source activée ne peut fournir de l\'audio sans perte. Ajoutez un module personnalisé pour lire les fichiers sans perte disponibles sans transcodage.</string>
-    <string name="sources_order_footer">Si une source n\'a pas un titre ou est inaccessible, ChordPlay essaie la suivante. Les sources situées au-dessus de YouTube peuvent remplacer son enregistrement lorsqu\'elles renvoient une meilleure version.</string>
+    <string name="sources_no_lossless">Aucune source activée ne peut fournir de l’audio sans perte. Ajoutez un module personnalisé pour lire les fichiers sans perte disponibles sans transcodage.</string>
+    <string name="sources_order_footer">Si une source n’a pas un titre ou est inaccessible, ChordPlay essaie la suivante. Les sources situées au-dessus de YouTube peuvent remplacer son enregistrement lorsqu’elles renvoient une meilleure version.</string>
     <string name="sources_order_header">Sources, testées dans cet ordre</string>
     <string name="sources_quality_capped">Cette connexion est réglée en dessous de la qualité Élevée, les flux sont donc transcodés pour respecter cette limite. Les téléchargements ne sont pas concernés.</string>
-    <string name="jiosaavn_mismatch_warning">Peut trouver la mauvaise version d\'un titre. Active-le à tes risques et périls.</string>
+    <string name="jiosaavn_mismatch_warning">Peut trouver la mauvaise version d’un titre. Active-le à tes risques et périls.</string>
     <string name="enable_jiosaavn">Activer JioSaavn ?</string>
     <string name="enable_anyway">Activer quand même</string>
-    <string name="sources_subtitle">D\'où vient l\'audio et l\'ordre utilisé</string>
+    <string name="sources_subtitle">D’où vient l’audio et l’ordre utilisé</string>
     <string name="source_matching">Correspondance des sources</string>
     <string name="upgrade_length_slack">Tolérance de durée</string>
     <string name="upgrade_length_slack_subtitle">Écart de durée maximal autorisé pour un flux de remplacement</string>
@@ -468,7 +468,7 @@
     <string name="spotify_canvas_setup_description">Pour utiliser Spotify Canvas, indiquez votre cookie sp_dc Spotify.</string>
     <string name="spotify_canvas_setup_steps">1. Connectez-vous sur open.spotify.com dans un navigateur.\n2. Ouvrez les outils de développement, puis Application et Cookies.\n3. Copiez la valeur du cookie sp_dc.\n4. Collez-la ci-dessous.</string>
     <string name="spotify_canvas_auto_hide">Masquer automatiquement les commandes</string>
-    <string name="spotify_canvas_auto_hide_subtitle">Réduit le demi-lecteur après 5 secondes pendant la lecture d\'un Spotify Canvas</string>
+    <string name="spotify_canvas_auto_hide_subtitle">Réduit le demi-lecteur après 5 secondes pendant la lecture d’un Spotify Canvas</string>
     <string name="prioritize_spotify_canvas">Privilégier Spotify Canvas</string>
     <string name="prioritize_spotify_canvas_subtitle">Essayer Spotify avant Apple Music et les autres sources de pochettes animées</string>
     <string name="status">Statut</string>
@@ -485,7 +485,7 @@
     <string name="tap_to_sign_in_discord">Appuyez pour vous connecter avec Discord</string>
     <string name="token">Jeton</string>
     <string name="turn_off_timer">Désactiver le minuteur</string>
-    <string name="undo_dislike">Annuler « Je n\'aime pas »</string>
+    <string name="undo_dislike">Annuler « Je n’aime pas »</string>
     <string name="verb_competing">Participe à</string>
     <string name="verb_listening">Écoute</string>
     <string name="verb_playing">Joue à</string>
@@ -494,12 +494,12 @@
         <item quantity="one">%1$d minute</item>
         <item quantity="other">%1$d minutes</item>
     </plurals>
-    <string name="biggest_day_note">Votre plus grosse journée était le %1$s, avec %2$s d\'écoute.</string>
+    <string name="biggest_day_note">Votre plus grosse journée était le %1$s, avec %2$s d’écoute.</string>
     <string name="close_replay">Fermer Replay</string>
-    <string name="couldnt_draw_picture">Impossible de créer l\'image</string>
+    <string name="couldnt_draw_picture">Impossible de créer l’image</string>
     <string name="default_replay_holder">Auditeur ChordPlay</string>
     <string name="different_albums">Albums différents</string>
-    <string name="genres_pending">Les genres apparaîtront à mesure que votre historique d\'écoute grandit</string>
+    <string name="genres_pending">Les genres apparaîtront à mesure que votre historique d’écoute grandit</string>
     <string name="hour_am">%1$d AM</string>
     <string name="hour_pm">%1$d PM</string>
     <string name="hours_minutes_short">%1$dh %2$dmin</string>
@@ -508,7 +508,7 @@
     <string name="lyrics_share_description">Les lignes que vous avez choisies, mises en page sur une carte avec la pochette.</string>
     <string name="lyrics_share_story">Convertir en story</string>
     <string name="lyrics_share_story_revert">Revenir à la carte</string>
-    <string name="listening_shape">Votre profil d\'écoute</string>
+    <string name="listening_shape">Votre profil d’écoute</string>
     <string name="member_since">Membre depuis</string>
     <string name="member_since_value">Membre depuis %1$s</string>
     <string name="midday">midi</string>
@@ -517,7 +517,7 @@
     <string name="minutes_grouped_short">%1$s min</string>
     <string name="minutes_listened">Minutes écoutées</string>
     <string name="minutes_short">%1$d min</string>
-    <string name="not_enough_listening">Pas encore assez d\'écoute</string>
+    <string name="not_enough_listening">Pas encore assez d’écoute</string>
     <string name="not_enough_this_month">Écoutez encore quelques chansons ce mois-ci pour débloquer votre Replay.</string>
     <string name="pinned">Épinglé</string>
     <string name="replay_across"> sur </string>
@@ -544,8 +544,8 @@
         <item quantity="other">%1$s minutes</item>
     </plurals>
     <string name="replay_mostly_around">, surtout vers %1$s.</string>
-    <string name="replay_private_counting">Calculé de façon privée à partir de l\'historique d\'écoute sur cet appareil</string>
-    <string name="replay_share_card_description">Une carte soignée avec vos principaux temps forts d\'écoute.</string>
+    <string name="replay_private_counting">Calculé de façon privée à partir de l’historique d’écoute sur cet appareil</string>
+    <string name="replay_share_card_description">Une carte soignée avec vos principaux temps forts d’écoute.</string>
     <string name="replay_share_summary_description">Un aperçu complet avec chansons, artistes, albums, genres et habitudes.</string>
     <string name="replay_songs_end"> ont rempli votre mois.</string>
     <string name="replay_songs_start">Au total, </string>
@@ -562,7 +562,7 @@
     <string name="top_song">Meilleure chanson</string>
     <string name="when_you_listen_the_most">Quand vous écoutez le plus</string>
     <string name="your_biggest_day">Votre plus grosse journée : %1$s</string>
-    <string name="your_listening_experience">Votre expérience d\'écoute</string>
+    <string name="your_listening_experience">Votre expérience d’écoute</string>
     <string name="your_lyrics_card">Votre carte de paroles</string>
     <string name="your_replay">Votre Replay</string>
     <plurals name="replay_artist_count">
@@ -582,24 +582,24 @@
     <string name="sort_music">Trier la musique</string>
     <string name="sort_title_ascending">Alphabétique (A à Z)</string>
     <string name="sort_title_descending">Alphabétique (Z à A)</string>
-    <string name="sort_date_added">Date d\'ajout (plus récent d\'abord)</string>
-    <string name="sort_date_modified">Date de modification (plus récent d\'abord)</string>
+    <string name="sort_date_added">Date d’ajout (plus récent d’abord)</string>
+    <string name="sort_date_modified">Date de modification (plus récent d’abord)</string>
     <string name="use_all_audio_folders">Utiliser tous les dossiers audio</string>
-    <string name="use_all_audio_folders_subtitle">Supprime la limite de dossier et analyse la musique sur tout l\'appareil</string>
+    <string name="use_all_audio_folders_subtitle">Supprime la limite de dossier et analyse la musique sur tout l’appareil</string>
     <string name="album">album</string>
     <string name="artist">artiste</string>
     <string name="webdav">WebDAV</string>
     <string name="webdav_subtitle">La musique sur ton serveur</string>
     <string name="webdav_not_configured">Connecte un serveur dans Sources</string>
-    <string name="webdav_empty">Aucun fichier audio trouvé sur le serveur WebDAV. Vérifie l\'URL dans les Paramètres.</string>
-    <string name="webdav_description">Relie ChordPlay à un dossier de musique WebDAV : ton dossier Musique Nextcloud ou n\'importe quel serveur compatible WebDAV.</string>
+    <string name="webdav_empty">Aucun fichier audio trouvé sur le serveur WebDAV. Vérifie l’URL dans les Paramètres.</string>
+    <string name="webdav_description">Relie ChordPlay à un dossier de musique WebDAV : ton dossier Musique Nextcloud ou n’importe quel serveur compatible WebDAV.</string>
     <string name="webdav_server_url">URL du serveur</string>
     <string name="webdav_server_url_hint">https://cloud.example.com/remote.php/dav/files/user/Music</string>
     <string name="webdav_disconnect">Déconnecter</string>
-    <string name="webdav_test_failed">Impossible de l\'atteindre : %1$s</string>
+    <string name="webdav_test_failed">Impossible de l’atteindre : %1$s</string>
     <string name="upload_to_webdav">Envoyer vers WebDAV</string>
     <string name="webdav_conflict_title">« %1$s » est déjà sur le serveur</string>
-    <string name="webdav_conflict_message">L\'écraser, ou garder les deux copies ?</string>
+    <string name="webdav_conflict_message">L’écraser, ou garder les deux copies ?</string>
     <string name="webdav_overwrite">Écraser</string>
     <string name="webdav_keep_both">Garder les deux</string>
     <string name="webdav_skip">Ignorer</string>
@@ -614,7 +614,7 @@
     <string name="smb_share_hint">Nom du partage, ex. Music</string>
     <string name="smb_folder_hint">Dossier (facultatif)</string>
     <string name="smb_disconnect">Déconnecter</string>
-    <string name="smb_test_failed">Impossible de l\'atteindre : %1$s</string>
+    <string name="smb_test_failed">Impossible de l’atteindre : %1$s</string>
     <string name="playlist">playlist</string>
     <string name="open">Ouvrir</string>
     <string name="open_playlist">Ouvrir la playlist</string>
@@ -637,26 +637,26 @@
     <string name="advanced_automix">Automix avancé</string>
     <string name="advanced_automix_subtitle">Mixe comme un DJ : garde les temps calés, place chaque changement sur le temps et coupe entre les morceaux qui ne se mélangent pas. Aucun traitement supplémentaire.</string>
     <string name="no_lyrics_sources_enabled">Aucune. Les paroles ne seront pas récupérées.</string>
-    <string name="song_cache_large_subtitle">Conserve jusqu\'à %1$s d\'audio téléchargé sur le disque. Cela peut occuper une part importante de votre espace libre.</string>
-    <string name="song_cache_limit_subtitle">Conserve l\'audio téléchargé sur le disque pour une recherche instantanée et de nouvelles écoutes</string>
-    <string name="replay_genres_enabled_subtitle">Demande à Last.fm les genres d\'un artiste. Seul le nom de l\'artiste est envoyé.</string>
+    <string name="song_cache_large_subtitle">Conserve jusqu’à %1$s d’audio téléchargé sur le disque. Cela peut occuper une part importante de votre espace libre.</string>
+    <string name="song_cache_limit_subtitle">Conserve l’audio téléchargé sur le disque pour une recherche instantanée et de nouvelles écoutes</string>
+    <string name="replay_genres_enabled_subtitle">Demande à Last.fm les genres d’un artiste. Seul le nom de l’artiste est envoyé.</string>
     <string name="replay_genres_disabled_subtitle">Le graphique des genres de Replay reste masqué tant que cette option est désactivée</string>
     <string name="swipe_plays_next">Glisser une chanson la fait jouer ensuite</string>
-    <string name="swipe_adds_to_queue">Lorsque c\'est désactivé, glisser ajoute la chanson à la fin de la file d\'attente</string>
-    <string name="import_backup_warning">Cela remplace les paramètres et l\'historique d\'écoute de cet appareil par le contenu du fichier. Exportez d\'abord les données actuelles si vous voulez les conserver.</string>
+    <string name="swipe_adds_to_queue">Lorsque c’est désactivé, glisser ajoute la chanson à la fin de la file d’attente</string>
+    <string name="import_backup_warning">Cela remplace les paramètres et l’historique d’écoute de cet appareil par le contenu du fichier. Exportez d’abord les données actuelles si vous voulez les conserver.</string>
     <string name="youtube_music_account">Compte YouTube Music</string>
     <string name="tap_to_sign_in_google">Appuyez pour vous connecter avec Google</string>
     <string name="export_succeeded">Paramètres et %1$s exportés</string>
-    <string name="export_failed">Échec de l\'exportation : %1$s</string>
+    <string name="export_failed">Échec de l’exportation : %1$s</string>
     <string name="import_succeeded">%1$s importé depuis v%2$s</string>
-    <string name="import_failed">Échec de l\'importation : %1$s</string>
+    <string name="import_failed">Échec de l’importation : %1$s</string>
     <string name="unknown_error">erreur inconnue</string>
-    <string name="no_listening_history">aucun historique d\'écoute</string>
+    <string name="no_listening_history">aucun historique d’écoute</string>
     <plurals name="listening_month_count">
-        <item quantity="one">%1$d mois d\'écoute</item>
-        <item quantity="other">%1$d mois d\'écoute</item>
+        <item quantity="one">%1$d mois d’écoute</item>
+        <item quantity="other">%1$d mois d’écoute</item>
     </plurals>
-    <string name="no_local_albums">Rien ici n\'appartient encore à un album ou à une playlist. Téléchargez un album complet ou une playlist et il apparaîtra ici.</string>
+    <string name="no_local_albums">Rien ici n’appartient encore à un album ou à une playlist. Téléchargez un album complet ou une playlist et il apparaîtra ici.</string>
     <string name="play_your_replay">Lire votre Replay</string>
     <string name="counted_on_device_with_bitchord">Calculé sur cet appareil avec ChordPlay</string>
     <string name="this_month">Ce mois-ci</string>
@@ -690,10 +690,10 @@
     <string name="listen_together_host_controls">Toi seul peux modifier la capacité ou retirer des auditeurs</string>
     <string name="listen_together_remove">Retirer</string>
     <string name="listen_together_activity">Activité récente</string>
-    <string name="listen_together_activity_footer">Cette session uniquement · plus récentes d\'abord · jusqu\'à 100 actions</string>
+    <string name="listen_together_activity_footer">Cette session uniquement · plus récentes d’abord · jusqu’à 100 actions</string>
     <string name="listen_together_activity_played">A lancé la lecture</string>
     <string name="listen_together_activity_paused">A mis en pause</string>
-    <string name="listen_together_activity_seeked">S\'est déplacé dans le titre</string>
+    <string name="listen_together_activity_seeked">S’est déplacé dans le titre</string>
     <string name="listen_together_activity_skipped">A passé au suivant</string>
     <string name="listen_together_activity_went_back">Est revenu en arrière</string>
     <string name="listen_together_activity_added">A ajouté à la file</string>
@@ -718,7 +718,7 @@
     <string name="listen_together_host">Hôte</string>
     <string name="listen_together_away">Absent — sa place est gardée</string>
     <string name="listen_together_landing_title">Lancer une session</string>
-    <string name="listen_together_landing_subtitle">Parce que la musique sonne mieux à plusieurs. Invite tes amis à écouter et à ajouter des titres en temps réel, où qu\'ils soient.</string>
+    <string name="listen_together_landing_subtitle">Parce que la musique sonne mieux à plusieurs. Invite tes amis à écouter et à ajouter des titres en temps réel, où qu’ils soient.</string>
     <string name="listen_together_create_action">Créer une session</string>
     <string name="listen_together_join_existing">Rejoindre une session existante</string>
     <string name="listen_together_create_sheet_subtitle">Choisis comment tu apparais et combien de personnes peuvent rejoindre.</string>
@@ -736,7 +736,7 @@
     <string name="listen_together_invite">Inviter</string>
     <string name="listen_together_host_only">Moi seul contrôle la musique</string>
     <string name="listen_together_host_only_subtitle">Les autres écoutent avec toi et peuvent mettre en pause sur leur propre appareil</string>
-    <string name="listen_together_host_only_notice">Seul l\'hôte peut contrôler la musique</string>
+    <string name="listen_together_host_only_notice">Seul l’hôte peut contrôler la musique</string>
     <string name="listen_together_leave">Quitter la session</string>
     <string name="listen_together_leave_subtitle">Les autres continuent d’écouter</string>
     <string name="listen_together_reconnecting">Reconnexion…</string>
@@ -752,11 +752,11 @@
     <string name="listen_together_ping">%1$d ms</string>
     <string name="listen_together_server_offline_dash">—</string>
     <string name="listen_together_invalid_server_url">URL de serveur invalide. Saisis une adresse valide (ex. https://your-server.com)</string>
-    <string name="listen_together_err_whitespace">L\'URL du serveur ne peut pas contenir d\'espaces</string>
-    <string name="listen_together_err_invalid_path">L\'URL du serveur contient un chemin invalide</string>
-    <string name="listen_together_err_no_path">L\'URL du serveur ne doit pas contenir de chemin</string>
-    <string name="listen_together_err_no_query">L\'URL du serveur ne doit pas contenir de paramètres de requête</string>
-    <string name="listen_together_err_no_fragment">L\'URL du serveur ne doit pas contenir de fragment</string>
+    <string name="listen_together_err_whitespace">L’URL du serveur ne peut pas contenir d’espaces</string>
+    <string name="listen_together_err_invalid_path">L’URL du serveur contient un chemin invalide</string>
+    <string name="listen_together_err_no_path">L’URL du serveur ne doit pas contenir de chemin</string>
+    <string name="listen_together_err_no_query">L’URL du serveur ne doit pas contenir de paramètres de requête</string>
+    <string name="listen_together_err_no_fragment">L’URL du serveur ne doit pas contenir de fragment</string>
     <string name="listen_together_err_invalid_port">Le port du serveur doit être compris entre 1 et 65535</string>
     <string name="listen_together_custom_server_connected">Connecté au serveur personnalisé</string>
     <string name="listen_together_custom_server_unreachable_fallback">Serveur personnalisé injoignable. Utilisation du serveur par défaut.</string>
@@ -767,7 +767,7 @@
 
     <string name="vietnamese">Vietnamien</string>
 
-    <string name="miscellaneous_footer">Une fois activé, fermer l\'application depuis les applications récentes arrête aussi la musique.</string>
+    <string name="miscellaneous_footer">Une fois activé, fermer l’application depuis les applications récentes arrête aussi la musique.</string>
 
 
     <plurals name="track_count_plural">
@@ -783,9 +783,9 @@
 
     <string name="add_addon">Ajouter une extension</string>
 
-    <string name="add_addon_detail">Pointez ChordPlay vers un serveur d\'extension hébergé ou partagé</string>
+    <string name="add_addon_detail">Pointez ChordPlay vers un serveur d’extension hébergé ou partagé</string>
 
-    <string name="addon_url_description">Collez l\'URL de l\'extension — racine ou manifest.json. ChordPlay lira ce qu\'il peut rechercher et diffuser.</string>
+    <string name="addon_url_description">Collez l’URL de l’extension — racine ou manifest.json. ChordPlay lira ce qu’il peut rechercher et diffuser.</string>
 
     <string name="advanced_options">Options avancées</string>
 
@@ -802,15 +802,15 @@
     <string name="automix_mode_performance_subtitle">4 threads · analyse la plus rapide · chauffe et batterie accrues</string>
 
 
-    <string name="automix_performance">Performance d\'Automix</string>
+    <string name="automix_performance">Performance d’Automix</string>
 
-    <string name="automix_performance_subtitle">Définit la quantité de CPU allouée à l\'analyse en arrière-plan</string>
+    <string name="automix_performance_subtitle">Définit la quantité de CPU allouée à l’analyse en arrière-plan</string>
 
     <string name="automix_performance_warning">Une performance plus élevée analyse plus vite mais utilise plus de batterie.</string>
 
     <string name="blur_unfocused_lyrics">Flouter les paroles non actives</string>
 
-    <string name="blur_unfocused_lyrics_subtitle">Garde l\'attention sur la ligne actuelle</string>
+    <string name="blur_unfocused_lyrics_subtitle">Garde l’attention sur la ligne actuelle</string>
 
     <string name="brand_account">Compte de marque</string>
 
@@ -820,9 +820,9 @@
 
     <string name="card_views_format">%1$s vues</string>
 
-    <string name="channel_session_unavailable">Aucune session ici — ouvrez d\'abord YouTube Music</string>
+    <string name="channel_session_unavailable">Aucune session ici — ouvrez d’abord YouTube Music</string>
 
-    <string name="channel_switch_instructions">Changez avec l\'avatar, puis appuyez sur Utiliser cette chaîne</string>
+    <string name="channel_switch_instructions">Changez avec l’avatar, puis appuyez sur Utiliser cette chaîne</string>
 
     <string name="choose_a_channel">Choisir une chaîne</string>
 
@@ -893,9 +893,9 @@
 
     <string name="radio_started">Radio %1$s démarrée</string>
 
-    <string name="revert_to_original">Rétablir l\'original</string>
+    <string name="revert_to_original">Rétablir l’original</string>
 
-    <string name="scrobble_primary_artist_only">Scrobbler uniquement l\'artiste principal</string>
+    <string name="scrobble_primary_artist_only">Scrobbler uniquement l’artiste principal</string>
 
     <string name="scrobble_primary_artist_only_subtitle">Utiliser le premier artiste si plusieurs sont crédités</string>
 
@@ -915,7 +915,7 @@
 
     <string name="shelf_concerts">Concerts</string>
 
-    <string name="shelf_energy_boosters">Plein d\'énergie</string>
+    <string name="shelf_energy_boosters">Plein d’énergie</string>
 
     <string name="shelf_featured_playlists_for_you">Playlists recommandées pour vous</string>
 
@@ -977,9 +977,9 @@
 
     <string name="shelf_youtube_charts">Classements YouTube</string>
 
-    <string name="sort_date_added_oldest">Date d\'ajout (plus anciens)</string>
+    <string name="sort_date_added_oldest">Date d’ajout (plus anciens)</string>
 
-    <string name="sort_date_added_toggle">Date d\'ajout</string>
+    <string name="sort_date_added_toggle">Date d’ajout</string>
 
     <string name="sort_default">Ordre par défaut</string>
 
@@ -991,17 +991,17 @@
 
     <string name="source_skipped_by_quality">Non utilisé sur %1$s · qualité réglée sur %2$s</string>
 
-    <string name="source_unrecognised">ChordPlay n\'a pas reconnu ce lien</string>
+    <string name="source_unrecognised">ChordPlay n’a pas reconnu ce lien</string>
 
     <string name="start_radio">Lancer la radio</string>
 
-    <string name="subscribe">S\'abonner</string>
+    <string name="subscribe">S’abonner</string>
 
     <string name="subscriptions">Abonnements</string>
 
     <string name="switch_account">Changer de compte</string>
 
-    <string name="switch_profile_hint">Changez via l\'avatar, puis utilisez ce profil.</string>
+    <string name="switch_profile_hint">Changez via l’avatar, puis utilisez ce profil.</string>
 
     <string name="unsubscribe">Se désabonner</string>
 
@@ -1060,7 +1060,7 @@
 
     <string name="prefer_music_only_subtitle">Pour les clips vidéo, affiche les détails de la vidéo pendant la recherche et le chargement de la version audio du catalogue</string>
     <string name="smart_version_alignment">Alignement audio intelligent</string>
-    <string name="smart_version_alignment_subtitle">Analyse les formes d\'onde pour retrouver le moment de lecture exactement correspondant</string>
+    <string name="smart_version_alignment_subtitle">Analyse les formes d’onde pour retrouver le moment de lecture exactement correspondant</string>
 
     <string name="equalizer_footer">Shapes the sound inside ChordPlay, before it reaches the system.</string>
 
@@ -1099,13 +1099,13 @@
     <string name="equalizer_balance_footer">Shifts the sound towards one ear by quietening the other.</string>
     <string name="equalizer_bitstream_title">Inactif pour le moment</string>
     <string name="equalizer_bitstream_subtitle">Ce titre est envoyé à la sortie sans être décodé</string>
-    <string name="equalizer_bitstream_footer">L\'égaliseur travaille sur de l\'audio décodé. Ce titre est transmis en bitstream pour que ton appareil le décode, il n\'y a donc aucun échantillon à filtrer ici.</string>
+    <string name="equalizer_bitstream_footer">L’égaliseur travaille sur de l’audio décodé. Ce titre est transmis en bitstream pour que ton appareil le décode, il n’y a donc aucun échantillon à filtrer ici.</string>
 
     <string name="system_equalizer">System equalizer</string>
 
-    <string name="system_equalizer_subtitle">Your device\'s own panel</string>
+    <string name="system_equalizer_subtitle">Your device’s own panel</string>
 
-    <string name="system_equalizer_footer">Runs after ChordPlay\'s, on the whole audio session. Using both applies both.</string>
+    <string name="system_equalizer_footer">Runs after ChordPlay’s, on the whole audio session. Using both applies both.</string>
 
     <string name="eq_preset_flat">Flat</string>
 
@@ -1163,8 +1163,8 @@
     <string name="cast_device_connecting">Connecting…</string>
     <string name="cast_device_connected">Casting</string>
     <string name="cast_stop">Stop casting</string>
-    <string name="cast_track_unsupported">This track can\'t be cast</string>
-    <string name="cast_connect_failed">Couldn\'t connect to the receiver</string>
+    <string name="cast_track_unsupported">This track can’t be cast</string>
+    <string name="cast_connect_failed">Couldn’t connect to the receiver</string>
     <string name="audio_pipeline_subtitle">Chemin du signal en direct, du décodeur à la sortie</string>
 
     <string name="pipeline_track_info">Track Info</string>
@@ -1291,23 +1291,23 @@
     <string name="spotify_library_subtitle">Vos playlists Spotify</string>
     <string name="spotify_sign_in">Se connecter avec Spotify</string>
     <string name="spotify_track_unavailable">Impossible de trouver ce titre sur YouTube Music</string>
-<string name="search_playlists">Search playlists</string><string name="chinese_simplified">Chinese (Simplified)</string><string name="chinese_traditional">Chinese (Traditional)</string><string name="design_style">Design Style</string><string name="design_style_subtitle">Switch between modern ChordPlay and classic style</string><string name="color_palette">Color Palette</string><string name="color_palette_subtitle">Curated atmospheric themes with glowing accents</string><string name="palette_electric_violet">Electric Violet</string><string name="palette_sunset_amber">Sunset Amber</string><string name="palette_emerald_noir">Emerald Noir</string><string name="palette_dynamic_monet">Dynamic Monet</string><string name="song_removed_from_playlist">Removed from playlist</string><string name="cannot_remove_not_in_playlist">Only available within a playlist</string><string name="in_playlist">In playlist</string><string name="will_remove">Will remove</string><string name="will_add">Will add</string><string name="playlists_updated">Playlists updated</string>    <string name="home_shelves">Sections de l\'accueil</string>
+<string name="search_playlists">Search playlists</string><string name="chinese_simplified">Chinese (Simplified)</string><string name="chinese_traditional">Chinese (Traditional)</string><string name="design_style">Design Style</string><string name="design_style_subtitle">Switch between modern ChordPlay and classic style</string><string name="color_palette">Color Palette</string><string name="color_palette_subtitle">Curated atmospheric themes with glowing accents</string><string name="palette_electric_violet">Electric Violet</string><string name="palette_sunset_amber">Sunset Amber</string><string name="palette_emerald_noir">Emerald Noir</string><string name="palette_dynamic_monet">Dynamic Monet</string><string name="song_removed_from_playlist">Removed from playlist</string><string name="cannot_remove_not_in_playlist">Only available within a playlist</string><string name="in_playlist">In playlist</string><string name="will_remove">Will remove</string><string name="will_add">Will add</string><string name="playlists_updated">Playlists updated</string>    <string name="home_shelves">Sections de l’accueil</string>
     <string name="search_source_youtube">YouTube</string>
     <string name="search_source_addons">Extensions</string>
     <string name="search_addons_none">Aucune extension activée. Ajoutez-en une dans Paramètres → Sources.</string>
     <string name="spotify_use_spdc_token">Utiliser le jeton sp_dc</string>
     <string name="settings_live_previews">Aperçus en direct des paramètres</string>
-    <string name="settings_live_previews_desc">Afficher des cartes d\'aperçu en direct en haut des paramètres d\'apparence, de lecteur et de paroles</string>
+    <string name="settings_live_previews_desc">Afficher des cartes d’aperçu en direct en haut des paramètres d’apparence, de lecteur et de paroles</string>
     <string name="lyrics_original_title">Rechercher les paroles avec le titre original</string>
     <string name="lyrics_original_title_desc">Restaurer le titre original de YouTube avant de rechercher les paroles pour trouver les titres traduits</string>
     <string name="checkout">Découvrir</string>
     <string name="play_together">Écouter ensemble</string>
-    <string name="play_together_active_desc">Salon d\'écoute actif connecté</string>
+    <string name="play_together_active_desc">Salon d’écoute actif connecté</string>
     <string name="play_together_inactive_desc">Créer ou rejoindre un salon synchronisé</string>
     <string name="spotify_connected_desc">Connecté pour les boucles vidéo Canvas</string>
     <string name="spotify_connect_desc">Connectez-vous pour synchroniser Spotify Canvas &amp; paroles</string>
     <string name="glass_intensity">Intensité du verre</string>
-    <string name="glass_refraction_desc">Réfraction et flou basés sur l\'arrière-plan</string>
+    <string name="glass_refraction_desc">Réfraction et flou basés sur l’arrière-plan</string>
     <string name="preferences_header">PRÉFÉRENCES</string>
     <string name="results_header">RÉSULTATS</string>
     <string name="categories_header">CATÉGORIES</string>
@@ -1324,18 +1324,18 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="agree_and_enable">Accepter &amp; Activer</string>
     <string name="preserve_style">Préserver le style</string>
     <string name="preserve_current_style">Préserver le style actuel</string>
-    <string name="preserve_style_desc">Conservez vos palettes de couleurs favorites depuis le menu de profil (jusqu\'à 5).</string>
+    <string name="preserve_style_desc">Conservez vos palettes de couleurs favorites depuis le menu de profil (jusqu’à 5).</string>
     <string name="your_space">Votre Espace</string>
     <string name="pin_to_your_space">Épingler à Votre Espace</string>
     <string name="unpin_from_your_space">Détacher de Votre Espace</string>
     <string name="roll_a_dice">Lancer les dés</string>
     <string name="instant_discovery_mix">Mix de découverte instantanée</string>
     <string name="lyrics_options">Options des paroles</string>
-    <string name="lyrics_options_subtitle">Personnalisez la typographie, le décalage temporel et l\'apparence</string>
+    <string name="lyrics_options_subtitle">Personnalisez la typographie, le décalage temporel et l’apparence</string>
     <string name="sync_offset">Décalage de synchronisation</string>
     <string name="font_family">Famille de police</string>
     <string name="upload_custom_font">Importer une police personnalisée</string>
-    <string name="import_font_hint">Importer un fichier .ttf ou .otf depuis l\'appareil</string>
+    <string name="import_font_hint">Importer un fichier .ttf ou .otf depuis l’appareil</string>
     <string name="text_size">Taille du texte</string>
     <string name="font_weight">Épaisseur de police</string>
     <string name="text_alignment">Alignement du texte</string>
@@ -1343,7 +1343,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="align_center">Centré</string>
     <string name="browse">Parcourir</string>
     <string name="change">Changer</string>
-    <string name="arrange_home_shelves">Organiser &amp; Activer les sections de l\'accueil</string>
+    <string name="arrange_home_shelves">Organiser &amp; Activer les sections de l’accueil</string>
     <string name="add_songs_to_playlist">Ajouter des titres à la playlist</string>
     <string name="search_songs_to_add">Rechercher des titres à ajouter…</string>
     <string name="suggested_for_playlist">Suggéré pour cette playlist</string>
@@ -1357,11 +1357,11 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="move_up">Monter</string>
     <string name="move_down">Descendre</string>
     <string name="shelf_speed_dial_label">Votre Espace</string>
-    <string name="shelf_speed_dial_desc">Favoris épinglés, mix et grille d\'accès rapide</string>
+    <string name="shelf_speed_dial_desc">Favoris épinglés, mix et grille d’accès rapide</string>
     <string name="shelf_quick_picks_label">Sélection rapide</string>
     <string name="shelf_quick_picks_desc">Radio instantanée sur 4 lignes</string>
     <string name="shelf_top_picks_label">Sélection pour vous</string>
-    <string name="shelf_top_picks_desc">Stations d\'artistes, mix et cartes phares</string>
+    <string name="shelf_top_picks_desc">Stations d’artistes, mix et cartes phares</string>
     <string name="shelf_similar_to_label">Similaire à vos écoutes récentes</string>
     <string name="shelf_similar_to_desc">Recommandations et radios basées sur vos titres récents</string>
     <string name="shelf_community_playlists_label">Playlists de la communauté</string>
@@ -1385,14 +1385,14 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="design_style_chordplay">ChordPlay Moderne</string>
     <string name="design_style_chordplay_desc">Verre lumineux atmosphérique, palettes vives et contrôles tactiles fluides</string>
     <string name="design_style_classic">Classique</string>
-    <string name="design_style_classic_desc">Interface sombre épurée inspirée d\'Apple Music avec lecteur standard</string>
+    <string name="design_style_classic_desc">Interface sombre épurée inspirée d’Apple Music avec lecteur standard</string>
     <string name="player_experience">Expérience de lecture</string>
     <string name="player_interface">Interface du lecteur</string>
     <string name="player_interface_desc">Choisissez entre WavePlay et la disposition classique ChordPlay</string>
     <string name="player_interface_waveplay">WavePlay</string>
     <string name="player_interface_waveplay_desc">Rubans synesthésiques, barre de progression ondulée et commandes lumineuses</string>
     <string name="player_interface_og">ChordPlay Classique</string>
-    <string name="player_interface_og_desc">Commandes classiques, barre de recherche et curseur de volume d\'origine</string>
+    <string name="player_interface_og_desc">Commandes classiques, barre de recherche et curseur de volume d’origine</string>
     <string name="player_layout">Disposition du lecteur</string>
     <string name="player_layout_modern">Ambiance Moderne</string>
     <string name="player_layout_modern_desc">Pochette flottante avec aura pulsée, capsule dépolie et actions rapides</string>
@@ -1412,8 +1412,8 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="pure_black_amoled_desc">Arrière-plans noirs purs pour économiser la batterie sur écran OLED</string>
     <string name="seasonal_theme">Thème saisonnier</string>
     <string name="seasonal_theme_subtitle">Icône hiver &amp; Noël, neige discrète et touches festives</string>
-    <string name="display_density">Densité d\'affichage</string>
-    <string name="display_density_subtitle">Ajuster l\'échelle des éléments pour afficher davantage de contenu</string>
+    <string name="display_density">Densité d’affichage</string>
+    <string name="display_density_subtitle">Ajuster l’échelle des éléments pour afficher davantage de contenu</string>
     <string name="typography_and_fonts">Typographie &amp; Polices</string>
     <string name="font_family_subtitle">Choisissez parmi des polices soignées ou chargez votre propre fichier</string>
     <string name="custom_font_file">Fichier personnalisé</string>
@@ -1433,12 +1433,12 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="font_family_monospace">Monospace</string>
     <string name="font_family_script">Cursive</string>
     <string name="fullscreen_artwork_lyrics">Paroles avec pochette plein écran</string>
-    <string name="action_like_favorite">J\'aime / Favori</string>
+    <string name="action_like_favorite">J’aime / Favori</string>
     <string name="action_remove_from_playlist">Retirer de la playlist</string>
     <string name="action_open_menu">Ouvrir le menu</string>
     <string name="action_none">Aucune</string>
     <string name="links_and_community">Liens &amp; Communauté</string>
-    <string name="font_choice_apple_desc">Typographie grotesque épurée emblématique d\'Apple Music</string>
+    <string name="font_choice_apple_desc">Typographie grotesque épurée emblématique d’Apple Music</string>
     <string name="font_choice_poppins_desc">Sans-serif géométrique moderne avec courbes généreuses</string>
     <string name="font_choice_parkinsans_desc">Grotesque expressive avec un caractère unique</string>
     <string name="font_choice_system_default">Système par défaut</string>
@@ -1462,7 +1462,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="dock_style_adaptive_desc">Dock de lecteur intégré avec verre dépoli adaptatif</string>
     <string name="dock_style_liquid_desc">Dock de lecteur intégré avec réfraction de verre liquide réel</string>
     <string name="lyrics_highlight_position">Position de la ligne active</string>
-    <string name="lyrics_highlight_position_subtitle">Position d\'ancrage pour la ligne de paroles en cours</string>
+    <string name="lyrics_highlight_position_subtitle">Position d’ancrage pour la ligne de paroles en cours</string>
     <string name="lyrics_highlight_top">Haut</string>
     <string name="lyrics_highlight_top_mid">Haut-Milieu</string>
     <string name="lyrics_highlight_center">Centre</string>
@@ -1473,7 +1473,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="estimated_seconds_remaining">~%1$ds restantes</string>
     <string name="landscape_display_header">Affichage paysage et voiture</string>
     <string name="landscape_font_size">Taille du texte paysage et voiture</string>
-    <string name="landscape_font_size_subtitle">Ajuste la typographie pour l\'écran de bord et la lisibilité en conduite</string>
+    <string name="landscape_font_size_subtitle">Ajuste la typographie pour l’écran de bord et la lisibilité en conduite</string>
     <string name="run_in_background">Exécuter en arrière-plan</string>
     <string name="songs_added_title">Titres ajoutés !</string>
     <string name="songs_added_to_playlist">%1$d titres ajoutés à %2$s</string>
@@ -1530,11 +1530,11 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="melody_rebuilding">Régénération de Melody…</string>
     <string name="melody_recent">Récent</string>
     <string name="melody_save">Enregistrer le mix</string>
-    <string name="melody_save_failed">Impossible d\'enregistrer Melody</string>
+    <string name="melody_save_failed">Impossible d’enregistrer Melody</string>
     <string name="melody_save_title">Enregistrer Melody</string>
     <string name="melody_saved">Melody enregistrée dans vos playlists</string>
-    <string name="melody_similar_liked">Titres similaires aux mentions J\'aime</string>
-    <string name="melody_similar_liked_subtitle">Utilisez vos coups de cœur pour trouver d\'autres titres similaires</string>
+    <string name="melody_similar_liked">Titres similaires aux mentions J’aime</string>
+    <string name="melody_similar_liked_subtitle">Utilisez vos coups de cœur pour trouver d’autres titres similaires</string>
     <string name="melody_started">ChordPlay Melody démarré</string>
     <string name="melody_starter_artists">Artistes de départ</string>
     <string name="melody_starter_build">Créer Melody</string>
@@ -1552,23 +1552,23 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="onboarding_accounts_subtitle">Associez vos comptes à tout moment pour synchroniser bibliothèque, playlists et scrobbling, ou commencez directement.</string>
     <string name="onboarding_accounts_title">Connexions facultatives</string>
     <string name="onboarding_accounts_title_named">Presque prêt, %1$s</string>
-    <string name="onboarding_add_source_desc">YouTube fonctionne d\'emblée ; les extensions débloquent le streaming sans perte</string>
+    <string name="onboarding_add_source_desc">YouTube fonctionne d’emblée ; les extensions débloquent le streaming sans perte</string>
     <string name="onboarding_add_source_title">Ajouter une extension ou un serveur</string>
     <string name="onboarding_addons_configured">%1$d configuré(s) · appuyez pour ajouter</string>
     <string name="onboarding_black_oled">Noir OLED</string>
     <string name="onboarding_cellular">Données mobiles</string>
     <string name="onboarding_connect">Connecter</string>
     <string name="onboarding_continue">Continuer</string>
-    <string name="onboarding_frame_drop_hint">%1$d%% de pertes d\'images avec Liquid Glass — activer « Réduire le flou dynamique » rendra l\'animation plus fluide.</string>
+    <string name="onboarding_frame_drop_hint">%1$d%% de pertes d’images avec Liquid Glass — activer « Réduire le flou dynamique » rendra l’animation plus fluide.</string>
     <string name="onboarding_get_started">Commencer</string>
     <string name="onboarding_glass_desc">Réfraction authentique et profondeur sur les barres et superpositions</string>
     <string name="onboarding_glass_strength">Intensité du verre</string>
-    <string name="onboarding_glass_unsupported">Non pris en charge sur cette version d\'Android — surfaces teintées de façon adaptative</string>
+    <string name="onboarding_glass_unsupported">Non pris en charge sur cette version d’Android — surfaces teintées de façon adaptative</string>
     <string name="onboarding_lastfm_desc">Scrobblez vos écoutes et enrichissez les genres musicaux</string>
     <string name="onboarding_name_placeholder">Votre nom (facultatif, local uniquement)</string>
-    <string name="onboarding_name_subtitle">Définissez votre nom d\'auditeur pour cet appareil — privé, local et sans compte requis.</string>
+    <string name="onboarding_name_subtitle">Définissez votre nom d’auditeur pour cet appareil — privé, local et sans compte requis.</string>
     <string name="onboarding_name_title">Bienvenue sur ChordPlay</string>
-    <string name="onboarding_preview_loading">Chargement d\'un extrait…</string>
+    <string name="onboarding_preview_loading">Chargement d’un extrait…</string>
     <string name="onboarding_reduce_blur_desc">Remplace le flou dynamique par des surfaces teintées légères sur les appareils modestes</string>
     <string name="onboarding_replay_tip">Vous pouvez retrouver cette configuration à tout moment dans Paramètres › Assistance &amp; communauté ou À propos.</string>
     <string name="onboarding_skip">Ignorer la configuration</string>
@@ -1576,11 +1576,11 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="onboarding_sound_title">Comment voulez-vous que ça sonne ?</string>
     <string name="onboarding_sources_label">Extensions &amp; Sources</string>
     <string name="onboarding_spotify_desc">Importez et parcourez vos playlists Spotify</string>
-    <string name="onboarding_start_listening">Commencer l\'écoute</string>
+    <string name="onboarding_start_listening">Commencer l’écoute</string>
     <string name="onboarding_style_subtitle">Essayez les palettes de couleurs, le Noir OLED, Liquid Glass ou le mode flou réduit en direct.</string>
     <string name="onboarding_style_title">Faites-en votre style</string>
     <string name="onboarding_summary_section">Votre configuration</string>
-    <string name="onboarding_welcome_subtitle">De la musique pure, open source &amp; sans pub — rejoignez la communauté ou personnalisez l\'application.</string>
+    <string name="onboarding_welcome_subtitle">De la musique pure, open source &amp; sans pub — rejoignez la communauté ou personnalisez l’application.</string>
     <string name="onboarding_wifi">Wi-Fi</string>
     <string name="onboarding_youtube_music">YouTube Music</string>
     <string name="onboarding_yt_desc">Accédez à votre bibliothèque, vos favoris &amp; votre historique</string>
@@ -1594,35 +1594,35 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="radio_stations">Stations pour vous</string>
     <string name="reddit_community_desc">r/ChordPlay • Échangez &amp; demandez des fonctionnalités</string>
     <string name="remove_from_cache">Supprimer du cache</string>
-    <string name="remove_from_history">Supprimer de l\'historique</string>
+    <string name="remove_from_history">Supprimer de l’historique</string>
     <string name="rename_preset">Renommer le préréglage</string>
     <string name="rename_preset_title">Renommer le préréglage</string>
     <string name="replay_welcome_setup">Rejouer la configuration initiale</string>
     <string name="replay_welcome_setup_subtitle">Rouvrir le pass interactif ChordPlay Pass et la configuration rapide</string>
-    <string name="shelf_melody_desc">Carte d\'accès au mix personnel infini</string>
+    <string name="shelf_melody_desc">Carte d’accès au mix personnel infini</string>
     <string name="shelf_melody_label">ChordPlay Melody</string>
-    <string name="shelf_replay_desc">Statistiques d\'écoute &amp; carte de rétrospective</string>
+    <string name="shelf_replay_desc">Statistiques d’écoute &amp; carte de rétrospective</string>
     <string name="find_your_mood">Trouvez votre humeur</string>
-    <string name="shelf_find_your_mood_desc">Tuiles d\'humeur et de genre sur l\'accueil</string>
+    <string name="shelf_find_your_mood_desc">Tuiles d’humeur et de genre sur l’accueil</string>
     <string name="shelf_replay_label">Replay</string>
-    <string name="shelves_empty_feed_hint">Ouvrez l\'onglet Accueil une fois pour charger les sections du flux ici aux côtés de vos cartes épinglées.</string>
+    <string name="shelves_empty_feed_hint">Ouvrez l’onglet Accueil une fois pour charger les sections du flux ici aux côtés de vos cartes épinglées.</string>
     <string name="shelves_feed_row_subtitle">Section du flux Accueil chargée</string>
-    <string name="shelves_hidden_subtitle">Masqué de l\'Accueil (réactivez pour afficher)</string>
+    <string name="shelves_hidden_subtitle">Masqué de l’Accueil (réactivez pour afficher)</string>
     <string name="shelves_hide_shelf">Masquer la section</string>
     <string name="shelves_show_all">Afficher toutes les sections masquées</string>
     <string name="shelves_show_shelf">Afficher la section</string>
     <string name="shelves_visibility_header">Cartes en vedette &amp; Visibilité</string>
-    <string name="show_melody_on_home">Afficher ChordPlay Melody sur l\'Accueil</string>
-    <string name="show_melody_on_home_subtitle">Affiche la carte du mix personnel Melody dans votre flux d\'Accueil</string>
+    <string name="show_melody_on_home">Afficher ChordPlay Melody sur l’Accueil</string>
+    <string name="show_melody_on_home_subtitle">Affiche la carte du mix personnel Melody dans votre flux d’Accueil</string>
     <string name="show_replay_in_library">Afficher Replay dans la Bibliothèque</string>
     <string name="show_replay_in_library_subtitle">Affiche vos cartes statistiques Replay en haut de la Bibliothèque</string>
-    <string name="show_replay_on_home">Afficher Replay sur l\'Accueil</string>
-    <string name="show_replay_on_home_subtitle">Affiche votre carte récapitulative Replay dans votre flux d\'Accueil</string>
+    <string name="show_replay_on_home">Afficher Replay sur l’Accueil</string>
+    <string name="show_replay_on_home_subtitle">Affiche votre carte récapitulative Replay dans votre flux d’Accueil</string>
     <string name="song_info">Informations sur le titre</string>
     <string name="song_info_album">Album</string>
     <string name="song_info_comments">Commentaires</string>
-    <string name="song_info_error">Certaines informations n\'ont pas pu être chargées.</string>
-    <string name="song_info_likes">Mentions J\'aime</string>
+    <string name="song_info_error">Certaines informations n’ont pas pu être chargées.</string>
+    <string name="song_info_likes">Mentions J’aime</string>
     <string name="song_info_release_date">Date de sortie</string>
     <string name="song_info_retry">Réessayer</string>
     <string name="song_info_unavailable">Non disponible</string>
@@ -1641,40 +1641,40 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="onboarding_identity_restored">%1$s restauré (%2$d paramètres)</string>
     <string name="onboarding_welcome_back_restore">Bon retour, %1$s · Appuyez pour restaurer</string>
     <string name="onboarding_github_tag">Étoiler &amp; Contribuer</string>
-    <string name="player_animation_speed">Vitesse d\'animation du lecteur</string>
-    <string name="player_animation_speed_subtitle">Ajustez la vitesse des transitions du lecteur vers la file d\'attente et les paroles</string>
-    <string name="sync_identity_card">Synchroniser la carte d\'identité</string>
+    <string name="player_animation_speed">Vitesse d’animation du lecteur</string>
+    <string name="player_animation_speed_subtitle">Ajustez la vitesse des transitions du lecteur vers la file d’attente et les paroles</string>
+    <string name="sync_identity_card">Synchroniser la carte d’identité</string>
     <string name="sync_identity_card_subtitle">Enregistrez votre profil, paramètres et statistiques dans Downloads/Music/ChordPlay/you</string>
     <string name="sync_identity_saved">Identité enregistrée dans %1$s</string>
-    <string name="sync_identity_failed">Impossible d\'enregistrer l\'identité : %1$s</string>
+    <string name="sync_identity_failed">Impossible d’enregistrer l’identité : %1$s</string>
     <string name="adaptive_dock_blur">Intensité du flou du dock</string>
     <string name="adaptive_dock_blur_subtitle">Opacité du verre dépoli pour le dock adaptatif</string>
     <string name="content_preferences_header">Préférences de contenu</string>
     <string name="drive_account_header">Compte Google</string>
-    <string name="drive_auto_sync_footer">Ce téléphone envoie son historique d\'écoute et récupère celui de vos autres appareils en arrière-plan quand la batterie n\'est pas faible. Une synchronisation manuelle compte dans le planning.</string>
+    <string name="drive_auto_sync_footer">Ce téléphone envoie son historique d’écoute et récupère celui de vos autres appareils en arrière-plan quand la batterie n’est pas faible. Une synchronisation manuelle compte dans le planning.</string>
     <string name="drive_auto_sync_header">Synchronisation automatique</string>
-    <string name="drive_backup_footer">Les sauvegardes sont conservées dans un dossier d\'application masqué de votre Google Drive et comptent dans votre stockage. Les mots de passe et connexions ne sont jamais inclus. Pour la supprimer, ouvrez Drive → Paramètres → Gérer les applications.</string>
+    <string name="drive_backup_footer">Les sauvegardes sont conservées dans un dossier d’application masqué de votre Google Drive et comptent dans votre stockage. Les mots de passe et connexions ne sont jamais inclus. Pour la supprimer, ouvrez Drive → Paramètres → Gérer les applications.</string>
     <string name="drive_backup_never">Jamais</string>
     <string name="drive_backup_restoring">Restauration…</string>
     <string name="drive_backup_row_subtitle">Sauvegarder et synchroniser Replay entre vos appareils</string>
     <string name="drive_backup_title">Sauvegarde Google Drive</string>
     <string name="drive_backup_unavailable">La sauvegarde Google Drive nécessite les services Google Play, absents de cet appareil.</string>
-    <string name="drive_choose_device">Choisir l\'appareil de ce téléphone</string>
+    <string name="drive_choose_device">Choisir l’appareil de ce téléphone</string>
     <string name="drive_choose_device_subtitle">Sauvegarder comme nouvel appareil, ou restaurer comme un appareil déjà dans Drive</string>
     <string name="drive_connect">Connecter Google Drive</string>
     <string name="drive_connect_failed">Connexion impossible : %1$s</string>
     <string name="drive_connect_subtitle">Choisissez un compte de ce téléphone pour la sauvegarde</string>
     <string name="drive_delete_mine_body">La sauvegarde de ce téléphone est supprimée de Google Drive et la synchronisation automatique est désactivée. Replay sur ce téléphone conserve tout, et Synchroniser maintenant lance une nouvelle sauvegarde.</string>
-    <string name="drive_device_not_set">Choisir l\'appareil</string>
+    <string name="drive_device_not_set">Choisir l’appareil</string>
     <string name="drive_device_synced">Synchronisé le %1$s</string>
-    <string name="drive_devices_checking">Recherche d\'appareils…</string>
+    <string name="drive_devices_checking">Recherche d’appareils…</string>
     <string name="drive_devices_failed">Impossible de charger les appareils : %1$s</string>
-    <string name="drive_devices_footer">L\'écoute de tous vos appareils s\'additionne dans Replay. Touchez un appareil pour supprimer sa sauvegarde.</string>
+    <string name="drive_devices_footer">L’écoute de tous vos appareils s’additionne dans Replay. Touchez un appareil pour supprimer sa sauvegarde.</string>
     <string name="drive_devices_header">Appareils</string>
-    <string name="drive_devices_none">Aucun appareil sur ce compte pour l\'instant</string>
-    <string name="drive_devices_none_other">Aucun autre appareil sur ce compte pour l\'instant</string>
+    <string name="drive_devices_none">Aucun appareil sur ce compte pour l’instant</string>
+    <string name="drive_devices_none_other">Aucun autre appareil sur ce compte pour l’instant</string>
     <string name="drive_devices_title">Sauvegarder ou restaurer en tant que</string>
-    <string name="drive_disconnect_confirm_body">La synchronisation s\'arrête. Tout ce qui est dans votre Drive est conservé, et l\'écoute de vos autres appareils est retirée de Replay sur ce téléphone jusqu\'à la reconnexion.</string>
+    <string name="drive_disconnect_confirm_body">La synchronisation s’arrête. Tout ce qui est dans votre Drive est conservé, et l’écoute de vos autres appareils est retirée de Replay sur ce téléphone jusqu’à la reconnexion.</string>
     <string name="drive_disconnect_confirm_title">Déconnecter Google Drive ?</string>
     <string name="drive_forked_notice">Un autre téléphone a été restauré comme cet appareil, ce téléphone se synchronise donc désormais en tant que %1$s.</string>
     <string name="drive_frequency_daily">Quotidienne</string>
@@ -1683,7 +1683,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="drive_included_identity_header">ChordPlay Identity</string>
     <string name="drive_included_identity_subtitle">Unique ID %1$s and preferences are included in sync</string>
     <string name="drive_new_device">Sauvegarder comme nouvel appareil</string>
-    <string name="drive_new_device_footer">L\'écoute de ce téléphone reste un appareil à part. Celle de vos autres appareils s\'y ajoute dans Replay.</string>
+    <string name="drive_new_device_footer">L’écoute de ce téléphone reste un appareil à part. Celle de vos autres appareils s’y ajoute dans Replay.</string>
     <string name="drive_over_cellular">Synchroniser via les données mobiles</string>
     <string name="drive_over_cellular_subtitle">Désactivé, les synchronisations automatiques attendent le Wi-Fi</string>
     <string name="drive_remove_confirm_body">Sa sauvegarde est supprimée de Google Drive et son écoute disparaît de Replay sur tous vos appareils. Action irréversible.</string>
@@ -1693,18 +1693,18 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="drive_rename_title">Renommer ce téléphone</string>
     <string name="drive_restore_action">Restaurer</string>
     <string name="drive_restore_as_done">Synchronisé en tant que %1$s · %2$s</string>
-    <string name="drive_restore_as_footer">Ce téléphone devient l\'appareil choisi : son historique d\'écoute et ses réglages remplacent ceux de ce téléphone.</string>
+    <string name="drive_restore_as_footer">Ce téléphone devient l’appareil choisi : son historique d’écoute et ses réglages remplacent ceux de ce téléphone.</string>
     <string name="drive_restore_as_header">Restaurer en tant que</string>
     <string name="drive_restore_as_subtitle">Choisissez un appareil de votre Drive à reprendre</string>
     <string name="drive_restore_as_title">Restaurer comme un autre appareil</string>
-    <string name="drive_restore_confirm_body">Ce téléphone devient %1$s. Son historique d\'écoute et ses réglages remplacent ceux de ce téléphone, qui se synchronisera désormais en tant que %1$s. Les connexions ne sont pas incluses.</string>
+    <string name="drive_restore_confirm_body">Ce téléphone devient %1$s. Son historique d’écoute et ses réglages remplacent ceux de ce téléphone, qui se synchronisera désormais en tant que %1$s. Les connexions ne sont pas incluses.</string>
     <string name="drive_restore_confirm_title">Restaurer en tant que %1$s ?</string>
-    <string name="drive_restore_connect_first">Connectez d\'abord un compte Google</string>
+    <string name="drive_restore_connect_first">Connectez d’abord un compte Google</string>
     <string name="drive_restore_failed">Échec de la restauration : %1$s</string>
     <string name="drive_restore_header">Restaurer</string>
     <string name="drive_sign_in_again">Se connecter</string>
-    <string name="drive_sign_in_again_subtitle">L\'accès à Google Drive a été retiré. Reconnectez-vous pour continuer à sauvegarder.</string>
-    <string name="drive_sync_done">Synchronisé à l\'instant</string>
+    <string name="drive_sign_in_again_subtitle">L’accès à Google Drive a été retiré. Reconnectez-vous pour continuer à sauvegarder.</string>
+    <string name="drive_sync_done">Synchronisé à l’instant</string>
     <string name="drive_sync_downloading">Téléchargement depuis %1$s · %2$d sur %3$d</string>
     <string name="drive_sync_failed">Échec de la synchronisation : %1$s</string>
     <string name="drive_sync_last">Dernière synchronisation</string>
@@ -1714,9 +1714,9 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="drive_sync_uploading">Envoi du mois %1$d sur %2$d</string>
     <string name="drive_this_phone">Ce téléphone</string>
     <string name="drive_this_phone_header">Ce téléphone</string>
-    <string name="drive_this_phone_subtitle">L\'appareil sous lequel ce téléphone sauvegarde</string>
-    <string name="hide_home_videos">Masquer les vidéos de l\'accueil</string>
-    <string name="hide_home_videos_subtitle">Masque les sections et cartes de clips vidéo sur l\'accueil</string>
+    <string name="drive_this_phone_subtitle">L’appareil sous lequel ce téléphone sauvegarde</string>
+    <string name="hide_home_videos">Masquer les vidéos de l’accueil</string>
+    <string name="hide_home_videos_subtitle">Masque les sections et cartes de clips vidéo sur l’accueil</string>
     <string name="hide_lyrics_on_player">Hide lyrics on player</string>
     <string name="hide_lyrics_on_player_subtitle">Hides the single-line lyrics preview on the main player screen</string>
     <string name="replay_year_albums">Albums you lived in</string>
@@ -1781,9 +1781,9 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="restore_identity_pass">Restore from Pass Card (PNG / JSON)</string>
     <string name="restore_identity_pass_subtitle">Pick a ChordPlay Pass image or identity file to restore settings &amp; stats</string>
     <string name="square_video_thumbnails">Miniatures vidéo carrées</string>
-    <string name="square_video_thumbnails_subtitle">Afficher les pochettes de clips au format carré plutôt qu\'en écran large</string>
+    <string name="square_video_thumbnails_subtitle">Afficher les pochettes de clips au format carré plutôt qu’en écran large</string>
     <string name="your_preferences">Vos préférences</string>
-    <string name="your_preferences_subtitle">Préférences de contenu de l\'accueil et disposition des sections</string>
+    <string name="your_preferences_subtitle">Préférences de contenu de l’accueil et disposition des sections</string>
     <string name="playback_recovery_stopped">La lecture a été arrêtée car ce titre n’a pas pu être lu.</string>
     <string name="playback_recovery_skipped">Impossible de lire ce titre. Passage au titre suivant.</string>
     <string name="queue_playlist_title">Enregistrer la file</string>
@@ -1860,7 +1860,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="player_elastic_cross_title">Interaction Play &amp; pilule qualité</string>
     <string name="player_elastic_cross_subtitle">Lecture/Pause, Précédent et Suivant déplacent et illuminent la pilule qualité, et les appuis en bas ondulent vers le haut.</string>
     <string name="player_elastic_buttons_header">Animations par bouton</string>
-    <string name="player_elastic_buttons_footer">Activez ou désactivez l\'effet élastique pour chaque bouton du lecteur.</string>
+    <string name="player_elastic_buttons_footer">Activez ou désactivez l’effet élastique pour chaque bouton du lecteur.</string>
     <string name="player_elastic_btn_play_pause">Lecture / Pause</string>
     <string name="player_elastic_btn_previous">Précédent</string>
     <string name="player_elastic_btn_next">Suivant</string>
@@ -1868,7 +1868,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="player_elastic_btn_repeat">Répéter</string>
     <string name="player_elastic_btn_lyrics">Paroles</string>
     <string name="player_elastic_btn_quality_pill">Pilule qualité</string>
-    <string name="player_elastic_btn_queue">File d\'attente</string>
+    <string name="player_elastic_btn_queue">File d’attente</string>
     <string name="nav_bar_tabs">Personnalisation de la barre dock</string>
     <string name="nav_bar_tabs_subtitle">Choisir et réorganiser les onglets</string>
     <string name="nav_bar_tabs_note">Recherche reste à la fin ; au moins un autre onglet doit rester activé.</string>
@@ -1890,24 +1890,24 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="enable_logging_confirm_message">Une fois activé, ChordPlay enregistre les événements internes, diagnostics de lecture, plantages et infos de l’appareil (%1$s, %2$s, app %3$s) dans un fichier local. Actif après redémarrage jusqu’à désactivation ; rien n’est envoyé automatiquement.</string>
     <string name="enable_logging_confirm_action">Enable logging</string>
     <string name="log_ready_title">Log recorded</string>
-    <string name="log_ready_message">The log is %1$s. Share it, or save it to your phone\'s storage.</string>
+    <string name="log_ready_message">The log is %1$s. Share it, or save it to your phone’s storage.</string>
     <string name="share_log">Share</string>
     <string name="save_log">Save to phone</string>
     <string name="log_saved">Log saved</string>
     <string name="log_save_failed">Impossible d’enregistrer le journal</string>
     <string name="offline_lyrics_prompt_title">Télécharger les paroles hors ligne ?</string>
-    <string name="offline_lyrics_prompt_message">Enregistrez les paroles synchronisées mot à mot et ligne par ligne hors ligne avec votre musique dans Download/Music/ChordPlay/lyrics afin de les consulter sans connexion.\n\nEn choisissant OK, vous activez ce paramètre et acceptez ces conditions. Si un fournisseur de paroles s\'y oppose, contactez impemailsyuses@gmail.com.</string>
+    <string name="offline_lyrics_prompt_message">Enregistrez les paroles synchronisées mot à mot et ligne par ligne hors ligne avec votre musique dans Download/Music/ChordPlay/lyrics afin de les consulter sans connexion.\n\nEn choisissant OK, vous activez ce paramètre et acceptez ces conditions. Si un fournisseur de paroles s’y oppose, contactez impemailsyuses@gmail.com.</string>
     <string name="okay">OK</string>
     <string name="not_now">Pas maintenant</string>
     <string name="never">Jamais</string>
-    <string name="keep_screen_on">Garder l\'écran allumé</string>
-    <string name="keep_screen_on_subtitle">Empêche l\'écran de s\'éteindre lors de l\'utilisation de ChordPlay</string>
+    <string name="keep_screen_on">Garder l’écran allumé</string>
+    <string name="keep_screen_on_subtitle">Empêche l’écran de s’éteindre lors de l’utilisation de ChordPlay</string>
     <string name="keep_screen_on_1_min">1 min</string>
     <string name="keep_screen_on_5_min">5 min</string>
     <string name="keep_screen_on_15_min">15 min</string>
     <string name="keep_screen_on_indefinitely">Indéfiniment</string>
     <string name="hide_ai_music">Masquer la musique IA</string>
-    <string name="hide_ai_music_subtitle" formatted="false">Retire les titres des artistes IA connus de la recherche, de l\'accueil, des mix et de la radio. Ce filtre n\'est pas efficace à 100 %.</string>
+    <string name="hide_ai_music_subtitle" formatted="false">Retire les titres des artistes IA connus de la recherche, de l’accueil, des mix et de la radio. Ce filtre n’est pas efficace à 100 %.</string>
     <string name="hide_ai_music_sources">Listes : Soul Over AI (CC BY 4.0), Spotify AI Blocker, aimusic-blocklist. ChordPlay met à jour les listes une fois par jour.</string>
     <string name="performance_profile">Profil de performances</string>
     <string name="performance_profile_auto">Auto</string>
@@ -1917,17 +1917,17 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="performance_profile_tier_saver">Uni + mouvement léger</string>
     <string name="performance_profile_customized">Personnalisé</string>
     <string name="performance_profile_auto_prefix">Auto · %1$s</string>
-    <string name="performance_profile_saver_desc">Utilise des aplats unis, limite l\'écran à 60 Hz et fige les boucles visuelles</string>
+    <string name="performance_profile_saver_desc">Utilise des aplats unis, limite l’écran à 60 Hz et fige les boucles visuelles</string>
     <string name="performance_profile_balanced_desc">Conserve le verre dépoli et le VRR adaptatif tout en calmant les animations passives</string>
     <string name="performance_profile_high_desc">Verrouille %1$d Hz avec flou complet et animations à 120 ips</string>
-    <string name="refresh_rate_adaptive_subtitle">Jusqu\'à %1$d Hz avec VRR adaptatif</string>
+    <string name="refresh_rate_adaptive_subtitle">Jusqu’à %1$d Hz avec VRR adaptatif</string>
     <string name="refresh_rate_pinned_subtitle">Verrouillé à %1$d Hz</string>
     <string name="performance_profile_high_confirm_title">Activer les hautes performances ?</string>
-    <string name="performance_profile_high_confirm_body">Verrouille la fréquence à %1$d Hz avec flou complet et boucles à 120 ips. Consomme plus de batterie et peut chauffer l\'appareil.</string>
+    <string name="performance_profile_high_confirm_body">Verrouille la fréquence à %1$d Hz avec flou complet et boucles à 120 ips. Consomme plus de batterie et peut chauffer l’appareil.</string>
     <string name="link_automix_canvas">Lier Automix et Canvas au profil</string>
-    <string name="link_automix_canvas_subtitle">Laisse le profil ajuster le CPU d\'Automix, la pochette animée et le flou en direct</string>
-    <string name="miniplayer_animation_speed">Vitesse d\'animation du mini-lecteur</string>
-    <string name="miniplayer_animation_speed_subtitle">Ajustez la vitesse d\'ouverture et de réduction du mini-lecteur</string>
+    <string name="link_automix_canvas_subtitle">Laisse le profil ajuster le CPU d’Automix, la pochette animée et le flou en direct</string>
+    <string name="miniplayer_animation_speed">Vitesse d’animation du mini-lecteur</string>
+    <string name="miniplayer_animation_speed_subtitle">Ajustez la vitesse d’ouverture et de réduction du mini-lecteur</string>
     <string name="extra_section">Extra</string>
     <string name="chordplay_repo_tile_title">ChordPlay</string>
     <string name="chordplay_repo_tile_subtitle">Dépôt GitHub</string>
@@ -1935,30 +1935,30 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="discord_tos_confirm_title">Discord Terms of Service notice</string>
     <string name="discord_tos_confirm_action">I understand, continue</string>
     <string name="spotify_tos_warning_title">Spotify Terms of Service notice</string>
-    <string name="spotify_tos_warning">This feature uses your personal Spotify session cookie (sp_dc) because Spotify does not offer a public API for Canvas or private library access here. Your cookie stays encrypted on this device and is sent only to Spotify, but using unofficial session tokens may violate Spotify\'s Terms of Service.</string>
+    <string name="spotify_tos_warning">This feature uses your personal Spotify session cookie (sp_dc) because Spotify does not offer a public API for Canvas or private library access here. Your cookie stays encrypted on this device and is sent only to Spotify, but using unofficial session tokens may violate Spotify’s Terms of Service.</string>
     <string name="spotify_tos_continue">Continue to sign in</string>
     <string name="update_signature_mismatch_body">ChordPlay %1$s utilise une nouvelle clé de signature : Android exige une réinstallation complète unique.</string>
-    <string name="update_signature_mismatch_steps">Sauvegardez d\'abord vos données dans Paramètres → Sauvegarde et restauration, enregistrez l\'APK dans Téléchargements, désinstallez cette version puis installez l\'APK enregistré.</string>
-    <string name="save_apk_to_downloads">Enregistrer l\'APK dans Téléchargements</string>
+    <string name="update_signature_mismatch_steps">Sauvegardez d’abord vos données dans Paramètres → Sauvegarde et restauration, enregistrez l’APK dans Téléchargements, désinstallez cette version puis installez l’APK enregistré.</string>
+    <string name="save_apk_to_downloads">Enregistrer l’APK dans Téléchargements</string>
     <string name="apk_saved_to_downloads">%1$s enregistré dans Téléchargements</string>
-    <string name="apk_save_failed">Impossible d\'enregistrer l\'APK : %1$s</string>
-    <string name="uninstall_current_app">Désinstaller l\'application actuelle</string>
-    <string name="save_apk_again">Enregistrer l\'APK à nouveau</string>
+    <string name="apk_save_failed">Impossible d’enregistrer l’APK : %1$s</string>
+    <string name="uninstall_current_app">Désinstaller l’application actuelle</string>
+    <string name="save_apk_again">Enregistrer l’APK à nouveau</string>
     <string name="reinstall_required">Réinstallation requise</string>
     <string name="hours_minutes_grouped_short">%1$sh %2$dmin</string>
     <string name="days_hours_minutes_grouped_short">%1$sj %2$dh %3$dmin</string>
-    <string name="time_listened">Temps d\'écoute</string>
+    <string name="time_listened">Temps d’écoute</string>
     <string name="replay_time_format">Format de durée Replay</string>
     <string name="replay_time_format_minutes">Minutes</string>
     <string name="replay_time_format_hours_minutes">Jours, h &amp; min</string>
-    <string name="replay_time_format_minutes_subtitle">Afficher les totaux d\'écoute en minutes</string>
-    <string name="replay_time_format_hours_minutes_subtitle">Afficher les totaux d\'écoute en jours, heures et minutes</string>
+    <string name="replay_time_format_minutes_subtitle">Afficher les totaux d’écoute en minutes</string>
+    <string name="replay_time_format_hours_minutes_subtitle">Afficher les totaux d’écoute en jours, heures et minutes</string>
     <string name="video_version">Version vidéo</string>
     <string name="switching_version">Changement…</string>
     <string name="download_format">Format de téléchargement</string>
     <string name="download_format_subtitle">Conteneur audio des titres téléchargés</string>
     <string name="download_format_auto">Auto (par défaut)</string>
-    <string name="download_format_auto_detail">WebM Opus en privé, M4A à l\'export, sans perte selon la source</string>
+    <string name="download_format_auto_detail">WebM Opus en privé, M4A à l’export, sans perte selon la source</string>
     <string name="download_format_m4a">M4A (AAC)</string>
     <string name="download_format_m4a_detail">Audio AAC natif en conteneur MP4 (sans réencodage)</string>
     <string name="download_format_mp3">MP3</string>
@@ -1966,26 +1966,26 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="extra_low_volume">Volume très bas</string>
     <string name="extra_low_volume_subtitle">Réduit le volume de sortie de 85 % (-16,5 dB) pour une écoute très discrète</string>
     <string name="smooth_pause">Pause en douceur</string>
-    <string name="smooth_pause_subtitle">Fait monter le son en douceur à la lecture et l\'estompe à la pause</string>
+    <string name="smooth_pause_subtitle">Fait monter le son en douceur à la lecture et l’estompe à la pause</string>
     <string name="play_along_settings_header">Accompagnement</string>
-    <string name="play_along_neural_model_title">Détection d\'accords avancée (modèle neuronal)</string>
+    <string name="play_along_neural_model_title">Détection d’accords avancée (modèle neuronal)</string>
     <string name="play_along_neural_model_not_downloaded">Télécharger le modèle neuronal optionnel (~%1$s Mo) pour plus de précision</string>
     <string name="play_along_neural_model_downloading">Téléchargement du modèle neuronal (%1$d%%)…</string>
-    <string name="play_along_neural_model_verifying">Vérification de l\'empreinte du modèle (SHA-256)…</string>
+    <string name="play_along_neural_model_verifying">Vérification de l’empreinte du modèle (SHA-256)…</string>
     <string name="play_along_neural_model_ready_active">Modèle neuronal actif (%1$s Mo)</string>
     <string name="play_along_neural_model_ready_paused">Modèle neuronal téléchargé (%1$s Mo) · DSP rapide actif</string>
     <string name="play_along_neural_model_error_subtitle">Échec du téléchargement ou de la vérification (appuyer pour réessayer)</string>
     <string name="play_along_neural_model_retry">Réessayer le téléchargement</string>
     <string name="play_along_neural_model_delete">Supprimer le modèle neuronal</string>
-    <string name="play_along_neural_model_delete_subtitle">Libérer %1$s Mo d\'espace &amp; utiliser le DSP rapide</string>
+    <string name="play_along_neural_model_delete_subtitle">Libérer %1$s Mo d’espace &amp; utiliser le DSP rapide</string>
     <string name="youtube_premium_audio">Audio YouTube Premium</string>
-    <string name="youtube_premium_audio_subtitle">J\'ai Premium : diffuser l\'Opus de meilleure qualité à ~256 kbps au lieu des 160 kbps standard</string>
-    <string name="artist_signatures">Signatures d\'artistes</string>
-    <string name="artist_signatures_subtitle">Affiche une signature manuscrite quand Apple Music n\'a pas de logo de titre</string>
-    <string name="artist_signatures_url">URL de l\'API de signatures</string>
+    <string name="youtube_premium_audio_subtitle">J’ai Premium : diffuser l’Opus de meilleure qualité à ~256 kbps au lieu des 160 kbps standard</string>
+    <string name="artist_signatures">Signatures d’artistes</string>
+    <string name="artist_signatures_subtitle">Affiche une signature manuscrite quand Apple Music n’a pas de logo de titre</string>
+    <string name="artist_signatures_url">URL de l’API de signatures</string>
     <string name="artist_signatures_url_hint">https://signatures.example.com</string>
-    <string name="artist_signatures_unconfigured">Non configuré — touchez pour définir l\'URL de l\'API</string>
-    <string name="artist_signatures_test_failed">Impossible de joindre l\'API à cette URL</string>
+    <string name="artist_signatures_unconfigured">Non configuré — touchez pour définir l’URL de l’API</string>
+    <string name="artist_signatures_test_failed">Impossible de joindre l’API à cette URL</string>
     <string name="signed_by">Signé par %1$s</string>
     <string name="lyrics_share_canvas">Canvas</string>
     <string name="lyrics_share_video">Vidéo</string>
@@ -2007,7 +2007,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="arrange_podcast_shelves">Sections des podcasts</string>
     <string name="audiobooks">Livres audio</string>
     <string name="audiobooks_chapters_count">%1$d chapitres</string>
-    <string name="audiobooks_continue_listening">Continuer l\'écoute</string>
+    <string name="audiobooks_continue_listening">Continuer l’écoute</string>
     <string name="audiobooks_play_book">Lire le livre audio</string>
     <string name="audiobooks_popular">Populaires sur LibriVox</string>
     <string name="audiobooks_resume_book">Reprendre le chapitre</string>
@@ -2018,26 +2018,26 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="cover_preview_next">Suivant</string>
     <string name="cover_preview_previous">Précédent</string>
     <string name="cover_priority">Priorité des pochettes</string>
-    <string name="cover_priority_reset">Réinitialiser l\'ordre</string>
+    <string name="cover_priority_reset">Réinitialiser l’ordre</string>
     <string name="cover_priority_subtitle">Faites glisser pour choisir quelle source de pochette animée essayer en premier</string>
     <string name="cover_provider_apple">Apple Music</string>
-    <string name="cover_provider_apple_subtitle">Pochettes animées d\'Apple Music</string>
+    <string name="cover_provider_apple_subtitle">Pochettes animées d’Apple Music</string>
     <string name="cover_provider_community">Communauté</string>
     <string name="cover_provider_community_subtitle">Pochettes animées sélectionnées par la communauté</string>
     <string name="cover_provider_spotify">Spotify Canvas</string>
-    <string name="cover_provider_spotify_setup_hint">Configurez Spotify Canvas ci-dessous pour l\'activer</string>
+    <string name="cover_provider_spotify_setup_hint">Configurez Spotify Canvas ci-dessous pour l’activer</string>
     <string name="cover_provider_spotify_subtitle">Canvas en boucle plein écran</string>
     <string name="cover_provider_tidal">Tidal</string>
     <string name="cover_provider_tidal_subtitle">Pochettes vidéo animées carrées de Tidal</string>
     <string name="customize">Personnaliser</string>
-    <string name="customize_home_shelves">Personnaliser l\'accueil</string>
+    <string name="customize_home_shelves">Personnaliser l’accueil</string>
     <string name="customize_podcast_shelves">Personnaliser les podcasts</string>
     <string name="offline_mode">Mode hors ligne</string>
     <string name="offline_mode_active_error">Le mode hors ligne est activé</string>
     <string name="offline_mode_desc">Lire uniquement la musique téléchargée et locale</string>
     <string name="player_elastic_podcast_subtitle">Activer séparément les rebonds élastiques, ondes voisines et anneaux orbitaux lents pour les boutons de podcasts et de livres audio.</string>
     <string name="player_elastic_podcast_title">Animations du lecteur de podcasts</string>
-    <string name="podcast_shelves_subtitle">Afficher ou masquer les sections de l\'onglet Podcasts</string>
+    <string name="podcast_shelves_subtitle">Afficher ou masquer les sections de l’onglet Podcasts</string>
     <string name="podcasts">Podcasts</string>
     <string name="podcasts_for_you_shelf">Émissions recommandées</string>
     <string name="podcasts_new_episodes_shelf">Nouveaux épisodes</string>
@@ -2057,30 +2057,30 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="csv_import_dest_ytm">YouTube Music</string>
     <string name="csv_import_ytm_requires_signin">Sign in to YouTube Music to create a cloud playlist.</string>
     <string name="csv_import_no_songs">No valid songs were found in this CSV file.</string>
-    <string name="csv_import_failed">Couldn\'t import the CSV: %1$s</string>
+    <string name="csv_import_failed">Couldn’t import the CSV: %1$s</string>
     <string name="customize_player_ui">Personnaliser le lecteur</string>
     <string name="player_card_lyrics">Paroles</string>
     <string name="player_card_play_along">Play Along</string>
     <string name="player_card_song_info">Infos du titre</string>
-    <string name="player_card_artist">À propos de l\'artiste</string>
+    <string name="player_card_artist">À propos de l’artiste</string>
     <string name="playlist_short">Playlist</string>
     <string name="playlist_type_local">Local (sur l’appareil)</string>
     <string name="saved_on_device">Enregistré sur cet appareil</string>
     <string name="songs_added_to_playlist_skipped_local">%1$d titres ajoutés à %2$s (%3$d locaux ignorés)</string>
-    <string name="offline_mode_song_not_downloaded">Le mode hors connexion est activé — ce titre n\'est pas téléchargé</string>
+    <string name="offline_mode_song_not_downloaded">Le mode hors connexion est activé — ce titre n’est pas téléchargé</string>
     <plurals name="offline_mode_skipped_online_songs">
         <item quantity="one">%1$d titre en ligne ignoré en mode hors connexion</item>
         <item quantity="other">%1$d titres en ligne ignorés en mode hors connexion</item>
     </plurals>
-    <string name="offline_mode_no_more_offline_songs">Plus aucun titre hors connexion dans la file d\'attente</string>
-    <string name="on_device_music">Musique sur l\'appareil</string>
+    <string name="offline_mode_no_more_offline_songs">Plus aucun titre hors connexion dans la file d’attente</string>
+    <string name="on_device_music">Musique sur l’appareil</string>
     <string name="on_device_music_subtitle">Téléchargements et fichiers audio locaux</string>
     <string name="on_device_filter_all">Tout</string>
     <string name="on_device_filter_local">Local</string>
     <string name="new_local_playlist">Nouvelle playlist locale</string>
-    <string name="on_device_storage_permission_prompt">Autorisez l\'accès audio pour inclure les fichiers locaux stockés sur votre appareil.</string>
+    <string name="on_device_storage_permission_prompt">Autorisez l’accès audio pour inclure les fichiers locaux stockés sur votre appareil.</string>
     <string name="grant_access">Autoriser</string>
-    <string name="no_on_device_music">Aucune musique sur l\'appareil pour le moment</string>
+    <string name="no_on_device_music">Aucune musique sur l’appareil pour le moment</string>
     <string name="no_local_playlists">Aucune playlist sur cet appareil pour le moment</string>
     <string name="create">Créer</string>
     <string name="no_downloaded_tracks">Aucun titre téléchargé</string>
@@ -2092,10 +2092,10 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="go_online">Passer en ligne</string>
     <string name="shuffle_all">Tout lire en aléatoire</string>
     <string name="offline_playlists">Playlists hors ligne</string>
-    <string name="on_device_albums">Albums sur l\'appareil</string>
-    <string name="on_device_songs">Titres sur l\'appareil</string>
-    <string name="offline_home_empty_subtitle">Téléchargez des titres ou autorisez l\'accès au stockage pour écouter hors ligne.</string>
-    <string name="grant_storage_access">Autoriser l\'accès au stockage</string>
+    <string name="on_device_albums">Albums sur l’appareil</string>
+    <string name="on_device_songs">Titres sur l’appareil</string>
+    <string name="offline_home_empty_subtitle">Téléchargez des titres ou autorisez l’accès au stockage pour écouter hors ligne.</string>
+    <string name="grant_storage_access">Autoriser l’accès au stockage</string>
     <string name="turn_off_offline_mode">Désactiver le mode hors ligne</string>
     <string name="add_custom_folder">+ Ajouter un dossier personnalisé</string>
     <string name="add_custom_folder_subtitle">Choisissez un dossier supplémentaire ou un répertoire sur carte SD</string>
@@ -2116,7 +2116,7 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="glass_depth">Glass Depth</string>
     <string name="glass_depth_subtitle" formatted="false">0% subtle flat glass to 100% bold 3D bevel and shadow</string>
     <string name="better_yt_algo">BetterYTAlgo</string>
-    <string name="better_yt_algo_subtitle">Use YouTube Music\'s watch continuation for Up Next &amp; raw Home feed (AI filter stays independent)</string>
+    <string name="better_yt_algo_subtitle">Use YouTube Music’s watch continuation for Up Next &amp; raw Home feed (AI filter stays independent)</string>
     <string name="sponsorblock_title">SponsorBlock</string>
     <string name="sponsorblock_enable">Enable SponsorBlock</string>
     <string name="sponsorblock_enable_subtitle">Skip non-music sections, sponsors, and intros on YouTube tracks</string>
@@ -2154,10 +2154,10 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="sponsorblock_cat_filler_desc">Off-topic tangents and filler chatter</string>
     <string name="lock_screen_title">Lock Screen</string>
     <string name="lock_screen_enable">Show on Lock Screen</string>
-    <string name="lock_screen_enable_subtitle">Display a customizable ChordPlay player over your phone\'s lock screen while playing</string>
+    <string name="lock_screen_enable_subtitle">Display a customizable ChordPlay player over your phone’s lock screen while playing</string>
     <string name="lock_screen_needs_permission">Grant Display over other apps below to enable</string>
     <string name="lock_screen_blocked">Blocked by system — check device permissions below</string>
-    <string name="lock_screen_footer">Your phone\'s PIN, pattern, or fingerprint lock stays intact underneath.</string>
+    <string name="lock_screen_footer">Your phone’s PIN, pattern, or fingerprint lock stays intact underneath.</string>
     <string name="lock_screen_look_section">Look</string>
     <string name="lock_screen_face_title">Face style</string>
     <string name="lock_screen_face_auto">Auto (Match theme)</string>
@@ -2227,5 +2227,5 @@ En activant cette option, vous acceptez ces conditions.</string>
     <string name="preset_dynamic_art">Dynamic</string>
     <string name="direct_source_stream">Direct Source Stream</string>
     <string name="direct_source_stream_subtitle">Stream directly from higher-ranked addons from the first note without early prefetch</string>
-    <string name="direct_source_stream_in_party">Off while you\'re in a Listen Together party</string>
+    <string name="direct_source_stream_in_party">Off while you’re in a Listen Together party</string>
 </resources>
